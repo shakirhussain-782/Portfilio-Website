@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shakir Hussain — Full Stack Web Developer | MERN Stack Expert</title>
+<meta name="description" content="Premium portfolio of Shakir Hussain, Full Stack Web Developer from Karachi, Pakistan. MERN Stack, React and Node.js expert building fast, beautiful web experiences.">
+<meta property="og:title" content="Shakir Hussain — Full Stack Web Developer">
+<meta property="og:description" content="Building digital experiences that impress. MERN Stack | React & Node Expert.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300d4ff'/%3E%3Cstop offset='1' stop-color='%23a855f7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='url(%23g)'/%3E%3Ctext x='50' y='67' font-size='46' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3ESH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{sans:['Poppins','sans-serif'],display:['Space Grotesk','sans-serif']},colors:{ink:'#05050f',electric:'#00d4ff',violet2:'#a855f7'}}}}
+</script>
+<style>
+:root{--blue:#00d4ff;--purple:#a855f7;--grad:linear-gradient(135deg,#00d4ff,#6366f1 48%,#a855f7)}
+*{scrollbar-width:thin;scrollbar-color:#2563eb #070714}
+::-webkit-scrollbar{width:9px}::-webkit-scrollbar-track{background:#070714}::-webkit-scrollbar-thumb{background:linear-gradient(#00d4ff,#a855f7);border-radius:99px}
+::selection{background:#7c3aed;color:#fff}
+html{scroll-behavior:smooth}
+body{background:#05050f;color:#e5e7eb;font-family:Poppins,sans-serif;overflow-x:hidden}
+section{scroll-margin-top:96px}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% auto;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.glass{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.glass-strong{background:rgba(13,13,32,.72);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
+.btn-primary{background:var(--grad);background-size:180% auto;box-shadow:0 10px 40px -8px rgba(99,102,241,.65),0 0 0 1px rgba(255,255,255,.12) inset;transition:.35s;color:#fff}
+.btn-primary:hover{background-position:right center;transform:translateY(-3px);box-shadow:0 20px 50px -8px rgba(0,212,255,.55),0 0 32px rgba(168,85,247,.35)}
+.btn-ghost{transition:.35s}
+.btn-ghost:hover{transform:translateY(-3px);border-color:rgba(0,212,255,.55);box-shadow:0 0 28px rgba(0,212,255,.18);background:rgba(0,212,255,.06)}
+.card-hover{transition:transform .5s cubic-bezier(.2,.8,.2,1),border-color .4s,box-shadow .5s;transform-style:preserve-3d;will-change:transform}
+.card-hover:hover{border-color:rgba(0,212,255,.45);box-shadow:0 24px 60px -18px rgba(0,212,255,.35),0 0 0 1px rgba(168,85,247,.12)}
+.reveal{opacity:0;transform:translateY(38px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal-l{opacity:0;transform:translateX(-44px);transition:all .9s cubic-bezier(.2,.8,.2,1)}
+.reveal-r{opacity:0;transform:translateX(44px);transition:all .9s cubic-bezier(.2,.8,.2,1)}
+.reveal-l.in,.reveal-r.in{opacity:1;transform:none}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-18px) rotate(6deg)}}
+@keyframes floaty2{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes pulseDot{0%{box-shadow:0 0 0 0 rgba(52,211,153,.6)}70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+@keyframes scrollWheel{0%{transform:translateY(0);opacity:1}70%{transform:translateY(12px);opacity:0}100%{transform:translateY(0);opacity:0}}
+@keyframes gradMove{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.marquee-track{display:flex;width:max-content;animation:marquee 26s linear infinite}
+.marquee-track:hover{animation-play-state:paused}
+.orb{position:absolute;border-radius:9999px;filter:blur(90px);pointer-events:none}
+.grid-bg{background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%)}
+.caret{display:inline-block;width:3px;height:1.05em;background:#00d4ff;margin-left:4px;vertical-align:-.15em;animation:blink 1s step-end infinite;box-shadow:0 0 12px #00d4ff}
+.nav-link{position:relative;transition:.3s}
+.nav-link::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--grad);border-radius:99px;transition:.35s}
+.nav-link:hover::after,.nav-link.active::after{width:100%}
+.nav-link:hover,.nav-link.active{color:#fff}
+#navbar.scrolled{background:rgba(6,6,20,.78);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,.08);box-shadow:0 12px 40px rgba(0,0,0,.45)}
+.proj-img{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.project-card:hover .proj-img{transform:scale(1.12) rotate(1deg)}
+.project-card .proj-veil{transition:.5s}
+.project-card:hover .proj-veil{opacity:.55}
+.skill-bar-fill{width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.circle-prog{transition:stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1)}
+.timeline-line{background:linear-gradient(#00d4ff,#6366f1,#a855f7);box-shadow:0 0 18px rgba(99,102,241,.7)}
+.t-dot{box-shadow:0 0 0 5px rgba(99,102,241,.18),0 0 22px rgba(0,212,255,.75)}
+.input{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.11);transition:.3s;color:#fff}
+.input:focus{outline:none;border-color:rgba(0,212,255,.65);box-shadow:0 0 0 4px rgba(0,212,255,.12),0 0 24px rgba(99,102,241,.18);background:rgba(255,255,255,.06)}
+.input::placeholder{color:#8b8fa3}
+select.input option{background:#0d0d24;color:#e5e7eb}
+.filter-btn{transition:.3s}
+.filter-btn.active{background:var(--grad);color:#fff;border-color:transparent;box-shadow:0 10px 30px -8px rgba(99,102,241,.7)}
+#cursorGlow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(0,212,255,.13),rgba(168,85,247,.09) 38%,transparent 68%);transform:translate(-50%,-50%);z-index:1;left:0;top:0}
+#cursorDot{position:fixed;width:8px;height:8px;border-radius:50%;background:#00d4ff;box-shadow:0 0 14px #00d4ff,0 0 30px rgba(168,85,247,.8);pointer-events:none;transform:translate(-50%,-50%);z-index:9999;left:0;top:0}
+#cursorRing{position:fixed;width:38px;height:38px;border-radius:50%;border:1.5px solid rgba(0,212,255,.55);pointer-events:none;transform:translate(-50%,-50%);z-index:9998;left:0;top:0;transition:width .25s,height .25s,border-color .25s,background .25s}
+#cursorRing.grow{width:64px;height:64px;border-color:rgba(168,85,247,.8);background:rgba(0,212,255,.07)}
+@media(hover:none),(max-width:768px){#cursorGlow,#cursorDot,#cursorRing{display:none}}
+#preloader{transition:opacity .6s,visibility .6s}
+#preloader.done{opacity:0;visibility:hidden}
+.loader-bar{animation:loadBar 1s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes loadBar{from{width:0}to{width:100%}}
+#testiTrack{transition:transform .75s cubic-bezier(.2,.8,.2,1)}
+#backTop{transition:.4s;opacity:0;pointer-events:none;transform:translateY(14px)}
+#backTop.show{opacity:1;pointer-events:auto;transform:none}
+#toast{transition:.45s cubic-bezier(.2,.8,.2,1)}
+.proj-card-hide{display:none}
+.noise{position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.028;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E")}
+:focus-visible{outline:2px solid #00d4ff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}.reveal,.reveal-l,.reveal-r{opacity:1;transform:none}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Shakir Hussain","jobTitle":"Full Stack Web Developer","email":"mailto:shakirhussainkhan9990@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Karachi","addressCountry":"PK"},"sameAs":["https://github.com/shakirhussain","https://www.linkedin.com/in/shakir-hussain-0121623a9"]}
+</script>
+</head>
+<body class="antialiased">
+<!-- Preloader -->
+<div id="preloader" class="fixed inset-0 z-[10000] flex flex-col items-center justify-center bg-[#05050f]">
+  <div class="font-display text-5xl md:text-6xl font-bold tracking-tight">SH<span class="grad-text">.</span></div>
+  <div class="mt-6 h-1 w-44 overflow-hidden rounded-full bg-white/10"><div class="loader-bar h-full rounded-full" style="background:linear-gradient(90deg,#00d4ff,#a855f7)"></div></div>
+  <p class="mt-4 text-xs uppercase tracking-[.35em] text-slate-400">Shakir Hussain</p>
+</div>
+
+<!-- Scroll progress -->
+<div class="fixed left-0 top-0 z-[9990] h-[3px] w-full bg-transparent"><div id="scrollProgress" class="h-full w-0" style="background:linear-gradient(90deg,#00d4ff,#6366f1,#a855f7);box-shadow:0 0 12px rgba(0,212,255,.8)"></div></div>
+
+<!-- Cursor + ambience -->
+<div id="cursorGlow" aria-hidden="true"></div><div id="cursorRing" aria-hidden="true"></div><div id="cursorDot" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+<canvas id="particles" class="pointer-events-none fixed inset-0 z-0 opacity-60" aria-hidden="true"></canvas>
+<div class="pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden="true">
+  <div class="grid-bg absolute inset-x-0 top-0 h-[720px]"></div>
+  <div class="orb -left-40 top-[-120px] h-[480px] w-[480px]" style="background:rgba(0,140,255,.22);animation:floaty 11s ease-in-out infinite"></div>
+  <div class="orb right-[-160px] top-[380px] h-[520px] w-[520px]" style="background:rgba(147,51,234,.18);animation:floaty 13s ease-in-out infinite reverse"></div>
+  <div class="orb bottom-[-200px] left-[30%] h-[440px] w-[440px]" style="background:rgba(79,70,229,.14);animation:floaty2 10s ease-in-out infinite"></div>
+</div>
+<svg width="0" height="0" class="absolute" aria-hidden="true"><defs><linearGradient id="circleGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00d4ff"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs></svg>
+
+<!-- ============ NAVBAR ============ -->
+<header id="navbar" class="fixed inset-x-0 top-0 z-[900] transition-all duration-500">
+  <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8" aria-label="Main navigation">
+    <a href="#home" class="font-display text-[28px] font-bold leading-none tracking-tight text-white" aria-label="Shakir Hussain home">SH<span class="grad-text">.</span></a>
+    <ul class="hidden items-center gap-8 text-[13px] font-medium uppercase tracking-wider text-slate-300 lg:flex">
+      <li><a class="nav-link active" href="#home">Home</a></li>
+      <li><a class="nav-link" href="#about">About</a></li>
+      <li><a class="nav-link" href="#skills">Skills</a></li>
+      <li><a class="nav-link" href="#projects">Projects</a></li>
+      <li><a class="nav-link" href="#experience">Experience</a></li>
+      <li><a class="nav-link" href="#testimonials">Reviews</a></li>
+      <li><a class="nav-link" href="#contact">Contact</a></li>
+    </ul>
+    <div class="flex items-center gap-3">
+      <a href="#contact" class="btn-primary hidden rounded-full px-6 py-2.5 text-sm font-semibold sm:inline-flex">Hire Me</a>
+      <button id="menuBtn" class="glass flex h-11 w-11 items-center justify-center rounded-xl text-white lg:hidden" aria-label="Toggle menu" aria-expanded="false">
+        <svg id="menuIconOpen" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+        <svg id="menuIconClose" class="hidden" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </nav>
+  <div id="mobileMenu" class="glass-strong mx-4 mb-4 hidden rounded-2xl p-5 lg:hidden">
+    <ul class="flex flex-col gap-1 text-sm font-medium text-slate-200">
+      <li><a class="mobile-link block rounded-lg px-3 py-2.5 hover:bg-white/5" href="#home">Home</a></li>
+      <li><a class="mobile-link block rounded-lg px-3 py-2.5 hover:bg-white/5" href="#about">About</a></li>
+      <li><a class="mobile-link block rounded-lg px-3 py-2.5 hover:bg-white/5" href="#skills">Skills</a></li>
+      <li><a class="mobile-link block rounded-lg px-3 py-2.5 hover:bg-white/5" href="#projects">Projects</a></li>
+      <li><a class="mobile-link block rounded-lg px-3 py-2.5 hover:bg-white/5" href="#experience">Experience</a></li>
+      <li><a class="mobile-link block rounded-lg px-3 py-2.5 hover:bg-white/5" href="#testimonials">Reviews</a></li>
+      <li><a class="mobile-link block rounded-lg px-3 py-2.5 hover:bg-white/5" href="#contact">Contact</a></li>
+      <li class="pt-2"><a href="#contact" class="mobile-link btn-primary block rounded-full px-6 py-3 text-center text-sm font-semibold">Hire Me</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="relative z-10">
+<!-- ============ HERO ============ -->
+<section id="home" class="relative flex min-h-screen items-center overflow-hidden pb-20 pt-36 md:pt-40">
+  <div class="absolute right-[8%] top-28 hidden h-28 w-28 rounded-full border border-cyan-400/30 lg:block" style="animation:floaty 8s ease-in-out infinite" aria-hidden="true"></div>
+  <div class="absolute left-[4%] top-[62%] hidden h-16 w-16 rotate-12 rounded-2xl border border-purple-400/40 lg:block" style="animation:floaty2 9s ease-in-out infinite" aria-hidden="true"></div>
+  <div class="absolute left-[46%] top-24 hidden text-3xl font-light text-cyan-300/50 lg:block" style="animation:floaty 7s ease-in-out infinite" aria-hidden="true">+</div>
+
+  <div class="mx-auto grid w-full max-w-7xl items-center gap-16 px-5 md:px-8 lg:grid-cols-[1.12fr_.88fr]">
+    <div>
+      <div class="reveal inline-flex items-center gap-2.5 rounded-full glass px-4 py-2 text-xs font-medium text-slate-200">
+        <span class="h-2 w-2 rounded-full bg-emerald-400" style="animation:pulseDot 2s infinite"></span>
+        Available for new projects <span class="text-slate-500">|</span> Karachi, Pakistan
+      </div>
+      <p class="reveal mt-7 font-display text-sm font-semibold uppercase tracking-[.35em] text-cyan-300" style="transition-delay:.08s">Shakir Hussain — Full Stack Developer</p>
+      <h1 class="reveal mt-5 font-display font-bold uppercase leading-[1.02]" style="font-size:clamp(2.7rem,6.2vw,5.1rem);transition-delay:.16s">
+        Building <span class="grad-text">Digital</span><br>Experiences<br>That Impress<span class="grad-text">.</span>
+      </h1>
+      <div class="reveal mt-6 flex h-8 items-center font-display text-lg font-medium text-slate-200 md:text-2xl" style="transition-delay:.24s" aria-live="polite">
+        <span id="typedText" class="grad-text font-semibold"></span><span class="caret" aria-hidden="true"></span>
+      </div>
+      <p class="reveal mt-5 max-w-xl text-[15px] leading-relaxed text-slate-400 md:text-base" style="transition-delay:.3s">I craft fast, scalable and beautiful web applications with the MERN stack — from pixel-perfect interfaces in React to secure, high-performance APIs in Node.js. Clean code, premium design, delivered on time.</p>
+
+      <div class="reveal mt-9 flex flex-wrap items-center gap-4" style="transition-delay:.38s">
+        <a href="#projects" class="btn-primary inline-flex items-center gap-2 rounded-full px-8 py-3.5 text-sm font-semibold">
+          View My Work
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#contact" class="btn-ghost glass inline-flex items-center gap-2 rounded-full px-8 py-3.5 text-sm font-semibold text-white">
+          Hire Me
+          <span class="h-1.5 w-1.5 rounded-full bg-cyan-400" style="box-shadow:0 0 10px #00d4ff"></span>
+        </a>
+        <div class="flex items-center gap-2.5">
+          <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" class="glass btn-ghost flex h-11 w-11 items-center justify-center rounded-full text-slate-200">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.28 1.06.41 2.24 0 1.6-.01 3.24-.01.68.21 1.67.79 1.67 4.57-1.52 7.86-5.83 7.86-10.91C23.5 5.65 18.35.5 12 .5z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/shakir-hussain-0121623a9" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" class="glass btn-ghost flex h-11 w-11 items-center justify-center rounded-full text-slate-200">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+          </a>
+          <a href="mailto:shakirhussainkhan9990@gmail.com" aria-label="Send email" class="glass btn-ghost flex h-11 w-11 items-center justify-center rounded-full text-slate-200">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="reveal mt-12 grid max-w-xl grid-cols-4 gap-3" style="transition-delay:.46s">
+        <div class="glass rounded-2xl px-3 py-4 text-center md:px-4">
+          <div class="font-display text-2xl font-bold text-white md:text-[28px]"><span class="counter" data-target="50" data-suffix="+">0</span></div>
+          <div class="mt-1 text-[10px] uppercase tracking-widest text-slate-400 md:text-[11px]">Projects Done</div>
+        </div>
+        <div class="glass rounded-2xl px-3 py-4 text-center md:px-4">
+          <div class="font-display text-2xl font-bold text-white md:text-[28px]"><span class="counter" data-target="30" data-suffix="+">0</span></div>
+          <div class="mt-1 text-[10px] uppercase tracking-widest text-slate-400 md:text-[11px]">Happy Clients</div>
+        </div>
+        <div class="glass rounded-2xl px-3 py-4 text-center md:px-4">
+          <div class="font-display text-2xl font-bold text-white md:text-[28px]"><span class="counter" data-target="3" data-suffix="+">0</span></div>
+          <div class="mt-1 text-[10px] uppercase tracking-widest text-slate-400 md:text-[11px]">Years Experience</div>
+        </div>
+        <div class="glass rounded-2xl px-3 py-4 text-center md:px-4">
+          <div class="font-display text-2xl font-bold text-white md:text-[28px]"><span class="counter" data-target="99" data-suffix="%">0</span></div>
+          <div class="mt-1 text-[10px] uppercase tracking-widest text-slate-400 md:text-[11px]">Client Satisfaction</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal-r relative mx-auto w-full max-w-[440px]" style="transition-delay:.25s">
+      <div class="absolute -inset-6 rounded-[2.2rem] opacity-70" style="background:linear-gradient(140deg,rgba(0,212,255,.35),rgba(99,102,241,.15) 45%,rgba(168,85,247,.4));filter:blur(28px)" aria-hidden="true"></div>
+      <div class="tilt card-hover glass-strong relative overflow-hidden rounded-[2rem] p-3">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=80" alt="Shakir Hussain — Full Stack Web Developer" class="h-[480px] w-full rounded-[1.6rem] object-cover md:h-[540px]" loading="eager">
+        <div class="pointer-events-none absolute inset-3 rounded-[1.6rem]" style="background:linear-gradient(to top,rgba(5,5,20,.72),transparent 45%)"></div>
+        <div class="absolute bottom-7 left-7 right-7 flex items-end justify-between">
+          <div>
+            <p class="font-display text-xl font-bold text-white">Shakir Hussain</p>
+            <p class="text-xs uppercase tracking-widest text-cyan-200">Full Stack Developer</p>
+          </div>
+          <div class="glass flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold text-white">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57L12 2z"/></svg>
+            5.0 Rated
+          </div>
+        </div>
+      </div>
+      <div class="glass-strong absolute -left-4 top-10 flex items-center gap-3 rounded-2xl px-4 py-3 shadow-2xl md:-left-12" style="animation:floaty2 6s ease-in-out infinite">
+        <span class="flex h-10 w-10 items-center justify-center rounded-xl font-display text-sm font-bold text-white" style="background:linear-gradient(135deg,#00d4ff,#2563eb)">Re</span>
+        <div><p class="text-sm font-semibold text-white">React Expert</p><p class="text-[11px] text-slate-400">Interfaces that feel alive</p></div>
+      </div>
+      <div class="glass-strong absolute -right-3 top-[46%] flex items-center gap-3 rounded-2xl px-4 py-3 shadow-2xl md:-right-10" style="animation:floaty2 7s ease-in-out infinite reverse">
+        <span class="flex h-10 w-10 items-center justify-center rounded-xl font-display text-sm font-bold text-white" style="background:linear-gradient(135deg,#22c55e,#15803d)">No</span>
+        <div><p class="text-sm font-semibold text-white">Node.js APIs</p><p class="text-[11px] text-slate-400">Fast, secure backends</p></div>
+      </div>
+      <div class="glass-strong absolute -bottom-5 left-8 flex items-center gap-3 rounded-2xl px-4 py-3 shadow-2xl" style="animation:floaty 8s ease-in-out infinite">
+        <span class="flex h-10 w-10 items-center justify-center rounded-xl text-cyan-300" style="background:rgba(0,212,255,.12);border:1px solid rgba(0,212,255,.3)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        </span>
+        <div><p class="text-sm font-semibold text-white">Karachi, Pakistan</p><p class="text-[11px] text-slate-400">Working worldwide, remotely</p></div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="absolute bottom-7 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-slate-400 transition hover:text-cyan-300 md:flex" aria-label="Scroll down">
+    <span class="text-[10px] uppercase tracking-[.3em]">Scroll</span>
+    <span class="flex h-9 w-[22px] justify-center rounded-full border border-white/25 pt-1.5"><span class="h-2 w-1 rounded-full bg-cyan-300" style="animation:scrollWheel 1.8s ease-in-out infinite"></span></span>
+  </a>
+</section>
+
+<!-- Marquee -->
+<div class="relative overflow-hidden border-y border-white/8 py-5" style="background:rgba(255,255,255,.02)" aria-hidden="true">
+  <div class="marquee-track gap-0 font-display text-lg font-bold uppercase tracking-widest text-slate-500">
+    <div class="flex shrink-0 items-center gap-10 pr-10">
+      <span>React</span><span class="text-cyan-400">*</span><span>Node.js</span><span class="text-purple-400">*</span><span>MongoDB</span><span class="text-cyan-400">*</span><span>Express</span><span class="text-purple-400">*</span><span>TypeScript</span><span class="text-cyan-400">*</span><span>Tailwind CSS</span><span class="text-purple-400">*</span><span>Next.js</span><span class="text-cyan-400">*</span><span>PostgreSQL</span><span class="text-purple-400">*</span><span>REST APIs</span><span class="text-cyan-400">*</span>
+    </div>
+    <div class="flex shrink-0 items-center gap-10 pr-10">
+      <span>React</span><span class="text-cyan-400">*</span><span>Node.js</span><span class="text-purple-400">*</span><span>MongoDB</span><span class="text-cyan-400">*</span><span>Express</span><span class="text-purple-400">*</span><span>TypeScript</span><span class="text-cyan-400">*</span><span>Tailwind CSS</span><span class="text-purple-400">*</span><span>Next.js</span><span class="text-cyan-400">*</span><span>PostgreSQL</span><span class="text-purple-400">*</span><span>REST APIs</span><span class="text-cyan-400">*</span>
+    </div>
+  </div>
+</div>
+<!-- ============ ABOUT ============ -->
+<section id="about" class="relative py-24 md:py-32">
+  <div class="mx-auto max-w-7xl px-5 md:px-8">
+    <div class="reveal mx-auto mb-16 max-w-2xl text-center">
+      <span class="glass inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-semibold uppercase tracking-[.25em] text-cyan-300">01 — About Me</span>
+      <h2 class="mt-5 font-display text-4xl font-bold leading-tight md:text-5xl">Developer. Designer.<br><span class="grad-text">Problem Solver.</span></h2>
+    </div>
+
+    <div class="grid items-center gap-12 lg:grid-cols-2">
+      <div class="reveal-l relative">
+        <div class="absolute -inset-4 rounded-[2rem] opacity-50" style="background:linear-gradient(140deg,rgba(0,212,255,.25),transparent 50%,rgba(168,85,247,.3));filter:blur(24px)" aria-hidden="true"></div>
+        <div class="tilt card-hover glass-strong relative overflow-hidden rounded-[1.6rem]">
+          <div class="flex items-center gap-2 border-b border-white/10 px-5 py-3.5">
+            <span class="h-3 w-3 rounded-full bg-rose-500"></span><span class="h-3 w-3 rounded-full bg-amber-400"></span><span class="h-3 w-3 rounded-full bg-emerald-400"></span>
+            <span class="ml-3 text-xs text-slate-400">shakir@mern-stack: ~/portfolio</span>
+          </div>
+          <div class="p-6 font-mono text-[13px] leading-7 md:text-sm">
+            <p><span class="text-purple-400">const</span> <span class="text-cyan-300">shakir</span> = {</p>
+            <p class="pl-5">role: <span class="text-emerald-300">"Full Stack Developer"</span>,</p>
+            <p class="pl-5">stack: [<span class="text-emerald-300">"MongoDB"</span>, <span class="text-emerald-300">"Express"</span>, <span class="text-emerald-300">"React"</span>, <span class="text-emerald-300">"Node"</span>],</p>
+            <p class="pl-5">location: <span class="text-emerald-300">"Karachi, PK"</span>,</p>
+            <p class="pl-5">focus: <span class="text-emerald-300">"Fast. Scalable. Beautiful."</span>,</p>
+            <p class="pl-5">hireable: <span class="text-amber-300">true</span></p>
+            <p>};</p>
+            <p class="mt-2"><span class="text-cyan-300">shakir</span>.<span class="text-purple-300">build</span>(<span class="text-emerald-300">"your next big product"</span>);</p>
+          </div>
+          <div class="flex flex-wrap gap-2 border-t border-white/10 px-6 py-5">
+            <span class="rounded-full border border-cyan-400/35 bg-cyan-400/10 px-3 py-1 text-xs font-medium text-cyan-200">Clean Code</span>
+            <span class="rounded-full border border-indigo-400/35 bg-indigo-400/10 px-3 py-1 text-xs font-medium text-indigo-200">REST APIs</span>
+            <span class="rounded-full border border-purple-400/35 bg-purple-400/10 px-3 py-1 text-xs font-medium text-purple-200">Responsive UI</span>
+            <span class="rounded-full border border-emerald-400/35 bg-emerald-400/10 px-3 py-1 text-xs font-medium text-emerald-200">SEO Ready</span>
+          </div>
+        </div>
+        <div class="glass-strong absolute -bottom-6 right-6 rounded-2xl px-5 py-4 text-center shadow-2xl">
+          <p class="font-display text-2xl font-bold text-white"><span class="counter" data-target="50" data-suffix="+">0</span></p>
+          <p class="text-[10px] uppercase tracking-widest text-slate-400">Projects Shipped</p>
+        </div>
+      </div>
+
+      <div class="reveal-r">
+        <h3 class="font-display text-2xl font-bold text-white md:text-3xl">Turning ideas into <span class="grad-text">production-ready products</span></h3>
+        <p class="mt-5 leading-relaxed text-slate-400">I am Shakir Hussain, a Full Stack Web Developer based in Karachi, Pakistan. For the past 3+ years I have helped startups, agencies and growing businesses launch fast websites and web apps — from e-commerce stores and SaaS dashboards to booking platforms and custom business tools.</p>
+        <p class="mt-4 leading-relaxed text-slate-400">My approach is simple: understand the business first, then build with clean architecture, obsessive attention to detail and performance budgets. The result is software that looks premium, loads instantly and scales without drama.</p>
+
+        <h4 class="mt-9 font-display text-lg font-semibold uppercase tracking-widest text-white">Why Hire Me?</h4>
+        <div class="mt-5 space-y-4">
+          <div class="glass card-hover flex gap-4 rounded-2xl p-5">
+            <span class="mt-0.5 flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-white" style="background:linear-gradient(135deg,#00d4ff,#2563eb);box-shadow:0 8px 24px -6px rgba(0,212,255,.6)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-5 6 5 6M16 6l5 6-5 6"/></svg>
+            </span>
+            <div><p class="font-semibold text-white">Full-Stack, End to End</p><p class="mt-1 text-sm leading-relaxed text-slate-400">Database design, APIs, auth, payments and deployment — one developer who owns the whole product, no hand-offs lost in translation.</p></div>
+          </div>
+          <div class="glass card-hover flex gap-4 rounded-2xl p-5">
+            <span class="mt-0.5 flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-white" style="background:linear-gradient(135deg,#6366f1,#a855f7);box-shadow:0 8px 24px -6px rgba(168,85,247,.6)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+            </span>
+            <div><p class="font-semibold text-white">Fast, Reliable Delivery</p><p class="mt-1 text-sm leading-relaxed text-slate-400">Clear milestones, daily updates and honest timelines. I ship on schedule — and I communicate before problems become surprises.</p></div>
+          </div>
+          <div class="glass card-hover flex gap-4 rounded-2xl p-5">
+            <span class="mt-0.5 flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-white" style="background:linear-gradient(135deg,#ec4899,#a855f7);box-shadow:0 8px 24px -6px rgba(236,72,153,.55)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L19 9l-4 3.4 1.2 5.1L12 14.9l-4.2 2.6L9 12.4 5 9l5.1-1.4L12 3z"/></svg>
+            </span>
+            <div><p class="font-semibold text-white">Premium UI, Real Performance</p><p class="mt-1 text-sm leading-relaxed text-slate-400">Awwwards-inspired interfaces with 90+ Lighthouse scores, smooth animations and a flawless experience on every device.</p></div>
+          </div>
+        </div>
+
+        <div class="mt-8 grid grid-cols-2 gap-3 text-sm">
+          <div class="glass rounded-xl px-4 py-3"><p class="text-[11px] uppercase tracking-widest text-slate-500">Name</p><p class="mt-0.5 font-medium text-white">Shakir Hussain</p></div>
+          <div class="glass rounded-xl px-4 py-3"><p class="text-[11px] uppercase tracking-widest text-slate-500">Location</p><p class="mt-0.5 font-medium text-white">Karachi, Pakistan</p></div>
+          <div class="glass rounded-xl px-4 py-3"><p class="text-[11px] uppercase tracking-widest text-slate-500">Email</p><a href="mailto:shakirhussainkhan9990@gmail.com" class="mt-0.5 block truncate font-medium text-cyan-300 hover:underline">shakirhussainkhan9990@gmail.com</a></div>
+          <div class="glass rounded-xl px-4 py-3"><p class="text-[11px] uppercase tracking-widest text-slate-500">Status</p><p class="mt-0.5 flex items-center gap-2 font-medium text-emerald-300"><span class="h-2 w-2 rounded-full bg-emerald-400" style="animation:pulseDot 2s infinite"></span>Open to work</p></div>
+        </div>
+
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#contact" class="btn-primary inline-flex items-center gap-2 rounded-full px-7 py-3 text-sm font-semibold">Let&apos;s Work Together
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" class="btn-ghost glass inline-flex items-center gap-2 rounded-full px-7 py-3 text-sm font-semibold text-white">View GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="relative py-24 md:py-32" style="background:linear-gradient(to bottom,transparent,rgba(99,102,241,.05) 30%,rgba(0,212,255,.04) 70%,transparent)">
+  <div class="mx-auto max-w-7xl px-5 md:px-8">
+    <div class="reveal mx-auto mb-16 max-w-2xl text-center">
+      <span class="glass inline-flex rounded-full px-4 py-1.5 text-xs font-semibold uppercase tracking-[.25em] text-cyan-300">02 — My Skills</span>
+      <h2 class="mt-5 font-display text-4xl font-bold leading-tight md:text-5xl">Tech I Use to <span class="grad-text">Build &amp; Ship</span></h2>
+      <p class="mt-4 text-slate-400">A battle-tested stack refined across 50+ shipped projects — frontend polish, backend muscle and everything in between.</p>
+    </div>
+
+    <div class="reveal grid grid-cols-2 gap-5 lg:grid-cols-4" id="circlesRow">
+      <div class="glass card-hover rounded-[1.6rem] p-6 text-center">
+        <div class="relative mx-auto h-[132px] w-[132px]">
+          <svg viewBox="0 0 120 120" class="h-full w-full -rotate-90"><circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="9"/><circle class="circle-prog" data-percent="95" cx="60" cy="60" r="54" fill="none" stroke="url(#circleGrad)" stroke-width="9" stroke-linecap="round" stroke-dasharray="339.29" stroke-dashoffset="339.29"/></svg>
+          <div class="absolute inset-0 flex flex-col items-center justify-center"><span class="circle-num font-display text-[26px] font-bold text-white" data-percent="95">0%</span></div>
+        </div>
+        <p class="mt-4 font-display font-semibold text-white">Frontend</p><p class="text-xs text-slate-400">React · TypeScript · Tailwind</p>
+      </div>
+      <div class="glass card-hover rounded-[1.6rem] p-6 text-center">
+        <div class="relative mx-auto h-[132px] w-[132px]">
+          <svg viewBox="0 0 120 120" class="h-full w-full -rotate-90"><circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="9"/><circle class="circle-prog" data-percent="92" cx="60" cy="60" r="54" fill="none" stroke="url(#circleGrad)" stroke-width="9" stroke-linecap="round" stroke-dasharray="339.29" stroke-dashoffset="339.29"/></svg>
+          <div class="absolute inset-0 flex flex-col items-center justify-center"><span class="circle-num font-display text-[26px] font-bold text-white" data-percent="92">0%</span></div>
+        </div>
+        <p class="mt-4 font-display font-semibold text-white">Backend &amp; APIs</p><p class="text-xs text-slate-400">Node.js · Express · REST</p>
+      </div>
+      <div class="glass card-hover rounded-[1.6rem] p-6 text-center">
+        <div class="relative mx-auto h-[132px] w-[132px]">
+          <svg viewBox="0 0 120 120" class="h-full w-full -rotate-90"><circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="9"/><circle class="circle-prog" data-percent="90" cx="60" cy="60" r="54" fill="none" stroke="url(#circleGrad)" stroke-width="9" stroke-linecap="round" stroke-dasharray="339.29" stroke-dashoffset="339.29"/></svg>
+          <div class="absolute inset-0 flex flex-col items-center justify-center"><span class="circle-num font-display text-[26px] font-bold text-white" data-percent="90">0%</span></div>
+        </div>
+        <p class="mt-4 font-display font-semibold text-white">Databases</p><p class="text-xs text-slate-400">MongoDB · PostgreSQL</p>
+      </div>
+      <div class="glass card-hover rounded-[1.6rem] p-6 text-center">
+        <div class="relative mx-auto h-[132px] w-[132px]">
+          <svg viewBox="0 0 120 120" class="h-full w-full -rotate-90"><circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="9"/><circle class="circle-prog" data-percent="85" cx="60" cy="60" r="54" fill="none" stroke="url(#circleGrad)" stroke-width="9" stroke-linecap="round" stroke-dasharray="339.29" stroke-dashoffset="339.29"/></svg>
+          <div class="absolute inset-0 flex flex-col items-center justify-center"><span class="circle-num font-display text-[26px] font-bold text-white" data-percent="85">0%</span></div>
+        </div>
+        <p class="mt-4 font-display font-semibold text-white">Tools &amp; DevOps</p><p class="text-xs text-slate-400">Git · Docker · CI/CD</p>
+      </div>
+    </div>
+
+    <div class="mt-6 grid grid-cols-2 gap-5 md:grid-cols-4">
+      <div class="reveal glass card-hover group rounded-[1.4rem] p-6">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" class="h-12 w-12 transition duration-500 group-hover:scale-110 group-hover:-rotate-6" loading="lazy" style="filter:drop-shadow(0 8px 20px rgba(0,212,255,.45))">
+        <p class="mt-4 font-display font-semibold text-white">React</p><p class="text-xs text-slate-400">Hooks · Redux · Router</p>
+        <div class="mt-4 h-1.5 overflow-hidden rounded-full bg-white/10"><div class="skill-bar-fill h-full rounded-full" data-width="96" style="background:linear-gradient(90deg,#00d4ff,#6366f1)"></div></div>
+      </div>
+      <div class="reveal glass card-hover group rounded-[1.4rem] p-6" style="transition-delay:.07s">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" class="h-12 w-12 transition duration-500 group-hover:scale-110" loading="lazy" style="filter:drop-shadow(0 8px 20px rgba(34,197,94,.4))">
+        <p class="mt-4 font-display font-semibold text-white">Node.js</p><p class="text-xs text-slate-400">Express · JWT · APIs</p>
+        <div class="mt-4 h-1.5 overflow-hidden rounded-full bg-white/10"><div class="skill-bar-fill h-full rounded-full" data-width="93" style="background:linear-gradient(90deg,#22c55e,#00d4ff)"></div></div>
+      </div>
+      <div class="reveal glass card-hover group rounded-[1.4rem] p-6" style="transition-delay:.14s">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" class="h-12 w-12 transition duration-500 group-hover:scale-110" loading="lazy" style="filter:drop-shadow(0 8px 20px rgba(34,197,94,.35))">
+        <p class="mt-4 font-display font-semibold text-white">MongoDB</p><p class="text-xs text-slate-400">Mongoose · Aggregation</p>
+        <div class="mt-4 h-1.5 overflow-hidden rounded-full bg-white/10"><div class="skill-bar-fill h-full rounded-full" data-width="90" style="background:linear-gradient(90deg,#22c55e,#a3e635)"></div></div>
+      </div>
+      <div class="reveal glass card-hover group rounded-[1.4rem] p-6" style="transition-delay:.21s">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" class="h-12 w-12 transition duration-500 group-hover:scale-110" loading="lazy" style="filter:drop-shadow(0 8px 20px rgba(59,130,246,.45))">
+        <p class="mt-4 font-display font-semibold text-white">TypeScript</p><p class="text-xs text-slate-400">Type-safe everything</p>
+        <div class="mt-4 h-1.5 overflow-hidden rounded-full bg-white/10"><div class="skill-bar-fill h-full rounded-full" data-width="88" style="background:linear-gradient(90deg,#3b82f6,#6366f1)"></div></div>
+      </div>
+      <div class="reveal glass card-hover group rounded-[1.4rem] p-6">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" class="h-12 w-12 transition duration-500 group-hover:scale-110" loading="lazy" style="filter:drop-shadow(0 8px 20px rgba(250,204,21,.35))">
+        <p class="mt-4 font-display font-semibold text-white">JavaScript</p><p class="text-xs text-slate-400">ES2024 · Async · DOM</p>
+        <div class="mt-4 h-1.5 overflow-hidden rounded-full bg-white/10"><div class="skill-bar-fill h-full rounded-full" data-width="97" style="background:linear-gradient(90deg,#facc15,#f97316)"></div></div>
+      </div>
+      <div class="reveal glass card-hover group rounded-[1.4rem] p-6" style="transition-delay:.07s">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" class="h-12 w-12 transition duration-500 group-hover:scale-110" loading="lazy" style="filter:drop-shadow(0 8px 20px rgba(0,212,255,.4))">
+        <p class="mt-4 font-display font-semibold text-white">Tailwind CSS</p><p class="text-xs text-slate-400">Utility-first design</p>
+        <div class="mt-4 h-1.5 overflow-hidden rounded-full bg-white/10"><div class="skill-bar-fill h-full rounded-full" data-width="95" style="background:linear-gradient(90deg,#00d4ff,#22d3ee)"></div></div>
+      </div>
+      <div class="reveal glass card-hover group rounded-[1.4rem] p-6" style="transition-delay:.14s">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" class="h-12 w-12 transition duration-500 group-hover:scale-110" loading="lazy" style="filter:drop-shadow(0 8px 20px rgba(56,130,246,.4))">
+        <p class="mt-4 font-display font-semibold text-white">PostgreSQL</p><p class="text-xs text-slate-400">Prisma · SQL design</p>
+        <div class="mt-4 h-1.5 overflow-hidden rounded-full bg-white/10"><div class="skill-bar-fill h-full rounded-full" data-width="84" style="background:linear-gradient(90deg,#38bdf8,#6366f1)"></div></div>
+      </div>
+      <div class="reveal glass card-hover group rounded-[1.4rem] p-6" style="transition-delay:.21s">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" class="h-12 w-12 transition duration-500 group-hover:scale-110" loading="lazy" style="filter:drop-shadow(0 8px 20px rgba(14,165,233,.4))">
+        <p class="mt-4 font-display font-semibold text-white">Docker &amp; Git</p><p class="text-xs text-slate-400">CI/CD · Deployment</p>
+        <div class="mt-4 h-1.5 overflow-hidden rounded-full bg-white/10"><div class="skill-bar-fill h-full rounded-full" data-width="86" style="background:linear-gradient(90deg,#0ea5e9,#a855f7)"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="relative py-24 md:py-32">
+  <div class="mx-auto max-w-7xl px-5 md:px-8">
+    <div class="reveal mx-auto mb-10 max-w-2xl text-center">
+      <span class="glass inline-flex rounded-full px-4 py-1.5 text-xs font-semibold uppercase tracking-[.25em] text-cyan-300">03 — Portfolio</span>
+      <h2 class="mt-5 font-display text-4xl font-bold leading-tight md:text-5xl">Featured <span class="grad-text">Projects</span></h2>
+      <p class="mt-4 text-slate-400">Real products, real users, real results. Filter by category or dive straight in.</p>
+    </div>
+
+    <div class="reveal mb-12 flex flex-wrap justify-center gap-3" role="group" aria-label="Filter projects">
+      <button class="filter-btn active glass rounded-full px-6 py-2.5 text-sm font-medium text-slate-200" data-filter="all">All Work</button>
+      <button class="filter-btn glass rounded-full px-6 py-2.5 text-sm font-medium text-slate-200" data-filter="mern">MERN Stack</button>
+      <button class="filter-btn glass rounded-full px-6 py-2.5 text-sm font-medium text-slate-200" data-filter="fullstack">Full-Stack Apps</button>
+      <button class="filter-btn glass rounded-full px-6 py-2.5 text-sm font-medium text-slate-200" data-filter="frontend">Frontend</button>
+    </div>
+
+    <div id="projectGrid" class="grid gap-7 md:grid-cols-2 lg:grid-cols-3">
+
+      <article class="project-card reveal glass card-hover tilt group overflow-hidden rounded-[1.6rem]" data-category="mern fullstack">
+        <div class="relative h-56 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=80" alt="ShopSphere e-commerce checkout" class="proj-img h-full w-full object-cover" loading="lazy">
+          <div class="proj-veil absolute inset-0 opacity-30" style="background:linear-gradient(to top,#0b0b22,transparent 65%)"></div>
+          <span class="absolute left-4 top-4 rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white" style="background:linear-gradient(90deg,#00d4ff,#6366f1);box-shadow:0 8px 24px -6px rgba(0,212,255,.7)">Featured</span>
+          <span class="absolute right-4 top-4 glass-strong rounded-full px-3 py-1 text-[11px] font-semibold text-emerald-300">+38% Sales</span>
+        </div>
+        <div class="p-6">
+          <h3 class="font-display text-xl font-bold text-white">ShopSphere</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-400">Full-featured e-commerce platform with cart, Stripe payments, admin dashboard, order tracking and inventory management.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-md bg-cyan-400/10 px-2.5 py-1 text-[11px] font-semibold text-cyan-300">React</span><span class="rounded-md bg-emerald-400/10 px-2.5 py-1 text-[11px] font-semibold text-emerald-300">Node.js</span><span class="rounded-md bg-green-400/10 px-2.5 py-1 text-[11px] font-semibold text-green-300">MongoDB</span><span class="rounded-md bg-indigo-400/10 px-2.5 py-1 text-[11px] font-semibold text-indigo-300">Stripe</span>
+          </div>
+          <div class="mt-6 flex gap-3">
+            <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" class="btn-primary flex flex-1 items-center justify-center gap-2 rounded-full py-2.5 text-sm font-semibold">Live Demo
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" aria-label="ShopSphere on GitHub" class="btn-ghost glass flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-white">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.28 1.06.41 2.24 0 1.6-.01 3.24-.01.68.21 1.67.79 1.67 4.57-1.52 7.86-5.83 7.86-10.91C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal glass card-hover tilt group overflow-hidden rounded-[1.6rem]" data-category="mern fullstack" style="transition-delay:.08s">
+        <div class="relative h-56 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80" alt="TaskFlow SaaS analytics dashboard" class="proj-img h-full w-full object-cover" loading="lazy">
+          <div class="proj-veil absolute inset-0 opacity-30" style="background:linear-gradient(to top,#0b0b22,transparent 65%)"></div>
+          <span class="absolute left-4 top-4 rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white" style="background:linear-gradient(90deg,#6366f1,#a855f7)">SaaS</span>
+          <span class="absolute right-4 top-4 glass-strong rounded-full px-3 py-1 text-[11px] font-semibold text-cyan-300">2.4k Users</span>
+        </div>
+        <div class="p-6">
+          <h3 class="font-display text-xl font-bold text-white">TaskFlow</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-400">Project management SaaS with Kanban boards, real-time collaboration, role-based access and analytics dashboards.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-md bg-cyan-400/10 px-2.5 py-1 text-[11px] font-semibold text-cyan-300">React</span><span class="rounded-md bg-indigo-400/10 px-2.5 py-1 text-[11px] font-semibold text-indigo-300">Socket.io</span><span class="rounded-md bg-emerald-400/10 px-2.5 py-1 text-[11px] font-semibold text-emerald-300">Express</span><span class="rounded-md bg-green-400/10 px-2.5 py-1 text-[11px] font-semibold text-green-300">MongoDB</span>
+          </div>
+          <div class="mt-6 flex gap-3">
+            <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" class="btn-primary flex flex-1 items-center justify-center gap-2 rounded-full py-2.5 text-sm font-semibold">Live Demo
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" aria-label="TaskFlow on GitHub" class="btn-ghost glass flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-white">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.28 1.06.41 2.24 0 1.6-.01 3.24-.01.68.21 1.67.79 1.67 4.57-1.52 7.86-5.83 7.86-10.91C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal glass card-hover tilt group overflow-hidden rounded-[1.6rem]" data-category="mern frontend" style="transition-delay:.16s">
+        <div class="relative h-56 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1000&q=80" alt="ChatSphere real-time messaging app" class="proj-img h-full w-full object-cover" loading="lazy">
+          <div class="proj-veil absolute inset-0 opacity-30" style="background:linear-gradient(to top,#0b0b22,transparent 65%)"></div>
+          <span class="absolute left-4 top-4 rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white" style="background:linear-gradient(90deg,#ec4899,#a855f7)">Real-Time</span>
+          <span class="absolute right-4 top-4 glass-strong rounded-full px-3 py-1 text-[11px] font-semibold text-purple-300">Live Chat</span>
+        </div>
+        <div class="p-6">
+          <h3 class="font-display text-xl font-bold text-white">ChatSphere</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-400">Real-time messaging app with group chats, media sharing, typing indicators and end-to-end encrypted direct messages.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-md bg-cyan-400/10 px-2.5 py-1 text-[11px] font-semibold text-cyan-300">React</span><span class="rounded-md bg-indigo-400/10 px-2.5 py-1 text-[11px] font-semibold text-indigo-300">Socket.io</span><span class="rounded-md bg-emerald-400/10 px-2.5 py-1 text-[11px] font-semibold text-emerald-300">Node.js</span><span class="rounded-md bg-amber-400/10 px-2.5 py-1 text-[11px] font-semibold text-amber-300">Redis</span>
+          </div>
+          <div class="mt-6 flex gap-3">
+            <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" class="btn-primary flex flex-1 items-center justify-center gap-2 rounded-full py-2.5 text-sm font-semibold">Live Demo
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" aria-label="ChatSphere on GitHub" class="btn-ghost glass flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-white">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.28 1.06.41 2.24 0 1.6-.01 3.24-.01.68.21 1.67.79 1.67 4.57-1.52 7.86-5.83 7.86-10.91C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal glass card-hover tilt group overflow-hidden rounded-[1.6rem]" data-category="fullstack mern">
+        <div class="relative h-56 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=80" alt="EduLearn online learning platform" class="proj-img h-full w-full object-cover" loading="lazy">
+          <div class="proj-veil absolute inset-0 opacity-30" style="background:linear-gradient(to top,#0b0b22,transparent 65%)"></div>
+          <span class="absolute left-4 top-4 rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white" style="background:linear-gradient(90deg,#00d4ff,#22c55e)">E-Learning</span>
+          <span class="absolute right-4 top-4 glass-strong rounded-full px-3 py-1 text-[11px] font-semibold text-emerald-300">120+ Courses</span>
+        </div>
+        <div class="p-6">
+          <h3 class="font-display text-xl font-bold text-white">EduLearn</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-400">Online learning platform with video lessons, quizzes, progress tracking, certificates and instructor revenue dashboards.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-md bg-cyan-400/10 px-2.5 py-1 text-[11px] font-semibold text-cyan-300">Next.js</span><span class="rounded-md bg-blue-400/10 px-2.5 py-1 text-[11px] font-semibold text-blue-300">TypeScript</span><span class="rounded-md bg-green-400/10 px-2.5 py-1 text-[11px] font-semibold text-green-300">PostgreSQL</span><span class="rounded-md bg-indigo-400/10 px-2.5 py-1 text-[11px] font-semibold text-indigo-300">Stripe</span>
+          </div>
+          <div class="mt-6 flex gap-3">
+            <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" class="btn-primary flex flex-1 items-center justify-center gap-2 rounded-full py-2.5 text-sm font-semibold">Live Demo
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" aria-label="EduLearn on GitHub" class="btn-ghost glass flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-white">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.28 1.06.41 2.24 0 1.6-.01 3.24-.01.68.21 1.67.79 1.67 4.57-1.52 7.86-5.83 7.86-10.91C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal glass card-hover tilt group overflow-hidden rounded-[1.6rem]" data-category="fullstack frontend" style="transition-delay:.08s">
+        <div class="relative h-56 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1000&q=80" alt="EstateHub real estate platform" class="proj-img h-full w-full object-cover" loading="lazy">
+          <div class="proj-veil absolute inset-0 opacity-30" style="background:linear-gradient(to top,#0b0b22,transparent 65%)"></div>
+          <span class="absolute left-4 top-4 rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white" style="background:linear-gradient(90deg,#6366f1,#00d4ff)">Real Estate</span>
+          <span class="absolute right-4 top-4 glass-strong rounded-full px-3 py-1 text-[11px] font-semibold text-cyan-300">Maps API</span>
+        </div>
+        <div class="p-6">
+          <h3 class="font-display text-xl font-bold text-white">EstateHub</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-400">Property marketplace with map search, advanced filters, virtual tours, agent messaging and mortgage calculator.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-md bg-cyan-400/10 px-2.5 py-1 text-[11px] font-semibold text-cyan-300">React</span><span class="rounded-md bg-blue-400/10 px-2.5 py-1 text-[11px] font-semibold text-blue-300">TypeScript</span><span class="rounded-md bg-green-400/10 px-2.5 py-1 text-[11px] font-semibold text-green-300">PostgreSQL</span><span class="rounded-md bg-amber-400/10 px-2.5 py-1 text-[11px] font-semibold text-amber-300">Mapbox</span>
+          </div>
+          <div class="mt-6 flex gap-3">
+            <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" class="btn-primary flex flex-1 items-center justify-center gap-2 rounded-full py-2.5 text-sm font-semibold">Live Demo
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" aria-label="EstateHub on GitHub" class="btn-ghost glass flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-white">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.28 1.06.41 2.24 0 1.6-.01 3.24-.01.68.21 1.67.79 1.67 4.57-1.52 7.86-5.83 7.86-10.91C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal glass card-hover tilt group overflow-hidden rounded-[1.6rem]" data-category="frontend mern" style="transition-delay:.16s">
+        <div class="relative h-56 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=80" alt="FoodFleet food delivery app" class="proj-img h-full w-full object-cover" loading="lazy">
+          <div class="proj-veil absolute inset-0 opacity-30" style="background:linear-gradient(to top,#0b0b22,transparent 65%)"></div>
+          <span class="absolute left-4 top-4 rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white" style="background:linear-gradient(90deg,#f97316,#ec4899)">Food Tech</span>
+          <span class="absolute right-4 top-4 glass-strong rounded-full px-3 py-1 text-[11px] font-semibold text-orange-300">GPS Tracking</span>
+        </div>
+        <div class="p-6">
+          <h3 class="font-display text-xl font-bold text-white">FoodFleet</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-400">Food delivery platform with live order tracking, restaurant dashboards, rider app flow and secure checkout.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-md bg-cyan-400/10 px-2.5 py-1 text-[11px] font-semibold text-cyan-300">React</span><span class="rounded-md bg-emerald-400/10 px-2.5 py-1 text-[11px] font-semibold text-emerald-300">Node.js</span><span class="rounded-md bg-green-400/10 px-2.5 py-1 text-[11px] font-semibold text-green-300">MongoDB</span><span class="rounded-md bg-indigo-400/10 px-2.5 py-1 text-[11px] font-semibold text-indigo-300">Tailwind</span>
+          </div>
+          <div class="mt-6 flex gap-3">
+            <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" class="btn-primary flex flex-1 items-center justify-center gap-2 rounded-full py-2.5 text-sm font-semibold">Live Demo
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" aria-label="FoodFleet on GitHub" class="btn-ghost glass flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-white">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.28 1.06.41 2.24 0 1.6-.01 3.24-.01.68.21 1.67.79 1.67 4.57-1.52 7.86-5.83 7.86-10.91C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <p class="reveal mt-12 text-center text-sm text-slate-400">Want the full breakdown? <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" class="font-semibold text-cyan-300 hover:underline">Explore all repositories on GitHub</a></p>
+  </div>
+</section>
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="relative py-24 md:py-32" style="background:linear-gradient(to bottom,transparent,rgba(168,85,247,.05) 30%,rgba(0,212,255,.04) 70%,transparent)">
+  <div class="mx-auto max-w-5xl px-5 md:px-8">
+    <div class="reveal mx-auto mb-16 max-w-2xl text-center">
+      <span class="glass inline-flex rounded-full px-4 py-1.5 text-xs font-semibold uppercase tracking-[.25em] text-cyan-300">04 — Journey</span>
+      <h2 class="mt-5 font-display text-4xl font-bold leading-tight md:text-5xl">Experience <span class="grad-text">Timeline</span></h2>
+      <p class="mt-4 text-slate-400">From first lines of JavaScript to shipping products used by thousands.</p>
+    </div>
+
+    <div class="relative pl-10 md:pl-14">
+      <div class="timeline-line absolute bottom-2 left-[13px] top-2 w-[3px] rounded-full md:left-[21px]" aria-hidden="true"></div>
+
+      <div class="reveal relative mb-10">
+        <span class="t-dot absolute -left-10 top-7 h-4 w-4 rounded-full bg-cyan-400 md:-left-14 md:h-5 md:w-5" aria-hidden="true"></span>
+        <div class="glass card-hover rounded-[1.6rem] p-7 md:p-8">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-white" style="background:linear-gradient(90deg,#00d4ff,#6366f1)">2024 — Present</span>
+            <span class="rounded-full border border-emerald-400/40 bg-emerald-400/10 px-3 py-1 text-xs font-semibold text-emerald-300">Freelance · Remote</span>
+          </div>
+          <h3 class="mt-4 font-display text-2xl font-bold text-white">Senior Full Stack Developer</h3>
+          <p class="text-sm font-medium text-cyan-300">Self-Employed — Clients worldwide</p>
+          <p class="mt-3 leading-relaxed text-slate-400">Leading end-to-end builds for startups and agencies: MERN platforms, dashboards and e-commerce. Own discovery, architecture, UI and deployment. 30+ clients, 99% satisfaction, repeat business from referrals.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-slate-300">Team Lead</span><span class="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-slate-300">Architecture</span><span class="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-slate-300">Client Strategy</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal relative mb-10" style="transition-delay:.08s">
+        <span class="t-dot absolute -left-10 top-7 h-4 w-4 rounded-full bg-indigo-400 md:-left-14 md:h-5 md:w-5" aria-hidden="true"></span>
+        <div class="glass card-hover rounded-[1.6rem] p-7 md:p-8">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-white" style="background:linear-gradient(90deg,#6366f1,#a855f7)">2023 — 2024</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs font-semibold text-slate-300">Karachi, PK</span>
+          </div>
+          <h3 class="mt-4 font-display text-2xl font-bold text-white">MERN Stack Developer</h3>
+          <p class="text-sm font-medium text-purple-300">Tech Solutions Agency</p>
+          <p class="mt-3 leading-relaxed text-slate-400">Built and maintained 20+ production applications. I introduced JWT auth flows, REST API versioning and MongoDB aggregation pipelines that cut dashboard load times by 40%.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-slate-300">REST APIs</span><span class="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-slate-300">MongoDB</span><span class="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-slate-300">Performance</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal relative mb-10" style="transition-delay:.16s">
+        <span class="t-dot absolute -left-10 top-7 h-4 w-4 rounded-full bg-purple-400 md:-left-14 md:h-5 md:w-5" aria-hidden="true"></span>
+        <div class="glass card-hover rounded-[1.6rem] p-7 md:p-8">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-white" style="background:linear-gradient(90deg,#a855f7,#ec4899)">2022 — 2023</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs font-semibold text-slate-300">Remote</span>
+          </div>
+          <h3 class="mt-4 font-display text-2xl font-bold text-white">Frontend Developer</h3>
+          <p class="text-sm font-medium text-pink-300">Digital Studio</p>
+          <p class="mt-3 leading-relaxed text-slate-400">Transformed Figma designs into responsive, pixel-perfect React interfaces. Focused on accessibility, smooth micro-interactions and design systems that sped up every future project.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-slate-300">React</span><span class="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-slate-300">Tailwind</span><span class="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-slate-300">Figma to Code</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal relative" style="transition-delay:.24s">
+        <span class="t-dot absolute -left-10 top-7 h-4 w-4 rounded-full bg-cyan-300 md:-left-14 md:h-5 md:w-5" aria-hidden="true"></span>
+        <div class="glass card-hover rounded-[1.6rem] p-7 md:p-8">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-slate-900" style="background:linear-gradient(90deg,#67e8f9,#a5b4fc)">2021 — 2022</span>
+            <span class="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs font-semibold text-slate-300">Where it began</span>
+          </div>
+          <h3 class="mt-4 font-display text-2xl font-bold text-white">Junior Web Developer</h3>
+          <p class="text-sm font-medium text-cyan-300">Web Agency — Karachi</p>
+          <p class="mt-3 leading-relaxed text-slate-400">Started with HTML, CSS and JavaScript fundamentals, then fell in love with React and Node. Shipped my first client website in month three — and never looked back.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-slate-300">JavaScript</span><span class="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-slate-300">Git</span><span class="rounded-md bg-white/5 px-2.5 py-1 text-[11px] text-slate-300">Responsive Design</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section id="testimonials" class="relative py-24 md:py-32">
+  <div class="mx-auto max-w-5xl px-5 md:px-8">
+    <div class="reveal mx-auto mb-14 max-w-2xl text-center">
+      <span class="glass inline-flex rounded-full px-4 py-1.5 text-xs font-semibold uppercase tracking-[.25em] text-cyan-300">05 — Testimonials</span>
+      <h2 class="mt-5 font-display text-4xl font-bold leading-tight md:text-5xl">What Clients <span class="grad-text">Say</span></h2>
+      <p class="mt-4 text-slate-400">Real feedback from real launches. 99% client satisfaction across 30+ engagements.</p>
+    </div>
+
+    <div class="reveal relative" id="testiWrap">
+      <div class="glass-strong relative overflow-hidden rounded-[2rem]">
+        <div class="absolute -right-16 -top-16 h-56 w-56 rounded-full" style="background:radial-gradient(circle,rgba(168,85,247,.28),transparent 70%)" aria-hidden="true"></div>
+        <div class="overflow-hidden">
+          <div id="testiTrack" class="flex">
+
+            <figure class="min-w-full px-7 py-10 text-center md:px-16">
+              <div class="flex justify-center gap-1 text-amber-400" aria-label="5 star rating">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57L12 2z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57L12 2z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57L12 2z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57L12 2z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57L12 2z"/></svg>
+              </div>
+              <blockquote class="mx-auto mt-6 max-w-2xl font-display text-xl leading-relaxed text-white md:text-2xl">&ldquo;Shakir rebuilt our store and sales jumped 38% in the first quarter. The design feels world-class, checkout is flawless, and he explained everything in plain language. Best developer we have worked with.&rdquo;</blockquote>
+              <figcaption class="mt-8 flex items-center justify-center gap-4">
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=160&q=80" alt="Ahmed Raza" class="h-14 w-14 rounded-full border-2 border-cyan-400/60 object-cover" loading="lazy">
+                <span class="text-left"><span class="block font-display font-semibold text-white">Ahmed Raza</span><span class="block text-sm text-slate-400">Founder, ShopSphere · E-commerce</span></span>
+              </figcaption>
+            </figure>
+
+            <figure class="min-w-full px-7 py-10 text-center md:px-16">
+              <div class="flex justify-center gap-1 text-amber-400" aria-label="5 star rating">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57L12 2z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57L12 2z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57L12 2z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57L12 2z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57L12 2z"/></svg>
+              </div>
+              <blockquote class="mx-auto mt-6 max-w-2xl font-display text-xl leading-relaxed text-white md:text-2xl">&ldquo;Our SaaS dashboard went from clunky to beautiful — and three times faster. Shakir thinks like a product partner, not just a coder. He flagged issues we had not even noticed. Rare talent.&rdquo;</blockquote>
+              <figcaption class="mt-8 flex items-center justify-center gap-4">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=80" alt="Sarah Mitchell" class="h-14 w-14 rounded-full border-2 border-purple-400/60 object-cover" loading="lazy">
+                <span class="text-left"><span class="block font-display font-semibold text-white">Sarah Mitchell</span><span class="block text-sm text-slate-400">Product Manager, TaskFlow · SaaS</span></span>
+              </figcaption>
+            </figure>
+
+            <figure class="min-w-full px-7 py-10 text-center md:px-16">
+              <div class="flex justify-center gap-1 text-amber-400" aria-label="5 star rating">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57L12 2z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57L12 2z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57L12 2z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57L12 2z"/></svg><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57L12 2z"/></svg>
+              </div>
+              <blockquote class="mx-auto mt-6 max-w-2xl font-display text-xl leading-relaxed text-white md:text-2xl">&ldquo;Delivered two weeks early, communicated every single day, and the site scores 98 on Lighthouse. Our bookings doubled after launch. I have already recommended Shakir to three other founders.&rdquo;</blockquote>
+              <figcaption class="mt-8 flex items-center justify-center gap-4">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80" alt="Bilal Khan" class="h-14 w-14 rounded-full border-2 border-indigo-400/60 object-cover" loading="lazy">
+                <span class="text-left"><span class="block font-display font-semibold text-white">Bilal Khan</span><span class="block text-sm text-slate-400">Owner, FoodFleet · Food Tech</span></span>
+              </figcaption>
+            </figure>
+
+          </div>
+        </div>
+      </div>
+
+      <button id="testiPrev" aria-label="Previous testimonial" class="glass btn-ghost absolute -left-3 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full text-white md:-left-6">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button id="testiNext" aria-label="Next testimonial" class="glass btn-ghost absolute -right-3 top-1/2 flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full text-white md:-right-6">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+      <div id="testiDots" class="mt-7 flex items-center justify-center gap-2.5" role="tablist" aria-label="Testimonial navigation"></div>
+    </div>
+  </div>
+</section>
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="relative py-24 md:py-32" style="background:linear-gradient(to bottom,transparent,rgba(99,102,241,.06) 40%,transparent)">
+  <div class="mx-auto max-w-7xl px-5 md:px-8">
+    <div class="reveal mx-auto mb-16 max-w-2xl text-center">
+      <span class="glass inline-flex rounded-full px-4 py-1.5 text-xs font-semibold uppercase tracking-[.25em] text-cyan-300">06 — Contact</span>
+      <h2 class="mt-5 font-display text-4xl font-bold leading-tight md:text-5xl">Let&apos;s Build Something<br><span class="grad-text">Extraordinary</span></h2>
+      <p class="mt-4 text-slate-400">Have a project, a job opportunity, or just an idea? My inbox is open — I usually reply within 24 hours.</p>
+    </div>
+
+    <div class="grid gap-8 lg:grid-cols-[.9fr_1.1fr]">
+      <div class="reveal-l space-y-5">
+        <a href="mailto:shakirhussainkhan9990@gmail.com" class="glass card-hover flex items-center gap-4 rounded-[1.4rem] p-6">
+          <span class="flex h-13 w-13 shrink-0 items-center justify-center rounded-2xl p-3.5 text-white" style="background:linear-gradient(135deg,#00d4ff,#2563eb);box-shadow:0 10px 28px -8px rgba(0,212,255,.65)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg>
+          </span>
+          <span class="min-w-0"><span class="block text-xs uppercase tracking-widest text-slate-500">Email me</span><span class="block truncate font-medium text-white">shakirhussainkhan9990@gmail.com</span></span>
+          <svg class="ml-auto shrink-0 text-slate-500" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+
+        <div class="glass card-hover flex items-center gap-4 rounded-[1.4rem] p-6">
+          <span class="flex shrink-0 items-center justify-center rounded-2xl p-3.5 text-white" style="background:linear-gradient(135deg,#6366f1,#a855f7);box-shadow:0 10px 28px -8px rgba(168,85,247,.6)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          </span>
+          <span><span class="block text-xs uppercase tracking-widest text-slate-500">Location</span><span class="block font-medium text-white">Karachi, Pakistan</span><span class="block text-sm text-slate-400">Working remotely, worldwide</span></span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-5">
+          <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" class="glass card-hover flex items-center gap-3.5 rounded-[1.4rem] p-6">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.28 1.06.41 2.24 0 1.6-.01 3.24-.01.68.21 1.67.79 1.67 4.57-1.52 7.86-5.83 7.86-10.91C23.5 5.65 18.35.5 12 .5z"/></svg>
+            <span><span class="block text-xs uppercase tracking-widest text-slate-500">GitHub</span><span class="block text-sm font-medium text-white">@shakirhussain</span></span>
+          </a>
+          <a href="https://www.linkedin.com/in/shakir-hussain-0121623a9" target="_blank" rel="noopener noreferrer" class="glass card-hover flex items-center gap-3.5 rounded-[1.4rem] p-6">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="#0ea5e9"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+            <span><span class="block text-xs uppercase tracking-widest text-slate-500">LinkedIn</span><span class="block text-sm font-medium text-white">Connect with me</span></span>
+          </a>
+        </div>
+
+        <button id="whatsappBtn" class="card-hover flex w-full items-center gap-4 rounded-[1.4rem] p-6 text-left" style="background:linear-gradient(135deg,rgba(22,163,74,.18),rgba(21,128,61,.08));border:1px solid rgba(34,197,94,.4)">
+          <span class="flex shrink-0 items-center justify-center rounded-2xl p-3.5 text-white" style="background:linear-gradient(135deg,#22c55e,#15803d);box-shadow:0 10px 28px -8px rgba(34,197,94,.7)">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.1 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87zm8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41z"/></svg>
+          </span>
+          <span><span class="block font-display font-semibold text-white">Chat on WhatsApp</span><span class="block text-sm text-slate-300">Fastest reply — usually within a few hours</span></span>
+          <svg class="ml-auto shrink-0 text-emerald-300" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+
+      <div class="reveal-r">
+        <form id="contactForm" class="glass-strong card-hover rounded-[1.8rem] p-7 md:p-9" novalidate>
+          <h3 class="font-display text-2xl font-bold text-white">Send a message</h3>
+          <p class="mt-1.5 text-sm text-slate-400">Tell me about your project — budget, timeline, the whole picture.</p>
+          <div class="mt-7 grid gap-5 sm:grid-cols-2">
+            <div>
+              <label for="fName" class="mb-2 block text-xs font-semibold uppercase tracking-widest text-slate-400">Your Name *</label>
+              <input id="fName" name="name" type="text" required placeholder="John Smith" class="input w-full rounded-xl px-4 py-3.5 text-sm" autocomplete="name">
+            </div>
+            <div>
+              <label for="fEmail" class="mb-2 block text-xs font-semibold uppercase tracking-widest text-slate-400">Email *</label>
+              <input id="fEmail" name="email" type="email" required placeholder="you@company.com" class="input w-full rounded-xl px-4 py-3.5 text-sm" autocomplete="email">
+            </div>
+          </div>
+          <div class="mt-5 grid gap-5 sm:grid-cols-2">
+            <div>
+              <label for="fService" class="mb-2 block text-xs font-semibold uppercase tracking-widest text-slate-400">Service Needed</label>
+              <select id="fService" name="service" class="input w-full rounded-xl px-4 py-3.5 text-sm">
+                <option>Full-Stack Web App (MERN)</option>
+                <option>Frontend / React Development</option>
+                <option>E-commerce Website</option>
+                <option>Landing Page / Portfolio</option>
+                <option>API Development</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div>
+              <label for="fBudget" class="mb-2 block text-xs font-semibold uppercase tracking-widest text-slate-400">Budget Range</label>
+              <select id="fBudget" name="budget" class="input w-full rounded-xl px-4 py-3.5 text-sm">
+                <option>Under $500</option>
+                <option selected>$500 — $2,000</option>
+                <option>$2,000 — $5,000</option>
+                <option>$5,000+</option>
+                <option>Let&apos;s discuss</option>
+              </select>
+            </div>
+          </div>
+          <div class="mt-5">
+            <label for="fMessage" class="mb-2 block text-xs font-semibold uppercase tracking-widest text-slate-400">Project Details *</label>
+            <textarea id="fMessage" name="message" required rows="5" placeholder="Hi Shakir, I need a..." class="input w-full resize-none rounded-xl px-4 py-3.5 text-sm leading-relaxed"></textarea>
+          </div>
+          <p id="formError" class="mt-3 hidden text-sm font-medium text-rose-300" role="alert"></p>
+          <button type="submit" class="btn-primary mt-7 flex w-full items-center justify-center gap-2.5 rounded-full py-4 text-sm font-semibold">
+            Send Message
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4 20-7z"/><path d="M22 2 11 13"/></svg>
+          </button>
+          <p class="mt-4 text-center text-xs text-slate-500">Opens your email app addressed to me — no spam, no mailing lists, ever.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="relative z-10 border-t border-white/8" style="background:rgba(255,255,255,.015)">
+  <div class="mx-auto max-w-7xl px-5 py-14 md:px-8">
+    <div class="flex flex-col items-center gap-8 text-center md:flex-row md:justify-between md:text-left">
+      <div>
+        <a href="#home" class="font-display text-3xl font-bold text-white">SH<span class="grad-text">.</span></a>
+        <p class="mt-2 max-w-xs text-sm text-slate-400">Shakir Hussain — Full Stack Web Developer crafting premium digital experiences from Karachi to the world.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <ul class="flex flex-wrap justify-center gap-x-7 gap-y-3 text-sm text-slate-300">
+          <li><a href="#about" class="transition hover:text-cyan-300">About</a></li>
+          <li><a href="#skills" class="transition hover:text-cyan-300">Skills</a></li>
+          <li><a href="#projects" class="transition hover:text-cyan-300">Projects</a></li>
+          <li><a href="#experience" class="transition hover:text-cyan-300">Experience</a></li>
+          <li><a href="#contact" class="transition hover:text-cyan-300">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="flex items-center gap-2.5">
+        <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="glass btn-ghost flex h-10 w-10 items-center justify-center rounded-full text-slate-200"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.28 1.06.41 2.24 0 1.6-.01 3.24-.01.68.21 1.67.79 1.67 4.57-1.52 7.86-5.83 7.86-10.91C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+        <a href="https://www.linkedin.com/in/shakir-hussain-0121623a9" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="glass btn-ghost flex h-10 w-10 items-center justify-center rounded-full text-slate-200"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0z"/></svg></a>
+        <a href="mailto:shakirhussainkhan9990@gmail.com" aria-label="Email" class="glass btn-ghost flex h-10 w-10 items-center justify-center rounded-full text-slate-200"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg></a>
+      </div>
+    </div>
+    <div class="mt-10 flex flex-col items-center justify-between gap-3 border-t border-white/8 pt-7 text-[13px] text-slate-500 md:flex-row">
+      <p>© <span id="year">2026</span> Shakir Hussain. All rights reserved.</p>
+      <p>Built with HTML, CSS &amp; JavaScript in Karachi, Pakistan.</p>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="Back to top" class="btn-primary fixed bottom-6 right-6 z-[950] flex h-12 w-12 items-center justify-center rounded-full">
+  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<div id="toast" class="glass-strong fixed bottom-8 left-1/2 z-[9995] flex max-w-[92vw] -translate-x-1/2 translate-y-24 items-center gap-3 rounded-2xl px-5 py-4 opacity-0 shadow-2xl" role="status" aria-live="polite">
+  <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-white" style="background:linear-gradient(135deg,#22c55e,#15803d)">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+  </span>
+  <span class="text-sm text-slate-100"><span id="toastTitle" class="block font-semibold">Message ready</span><span id="toastMsg" class="block text-xs text-slate-400">Your email app should open in a moment.</span></span>
+</div>
+<script>
+(function () {
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+  /* ---------- Preloader ---------- */
+  var preloader = document.getElementById("preloader");
+  function hidePreloader() { if (preloader) preloader.classList.add("done"); }
+  window.addEventListener("load", function () { setTimeout(hidePreloader, 450); });
+  setTimeout(hidePreloader, 2200);
+
+  /* ---------- Navbar / progress / back-top on scroll ---------- */
+  var navbar = document.getElementById("navbar");
+  var progress = document.getElementById("scrollProgress");
+  var backTop = document.getElementById("backTop");
+  function onScroll() {
+    var y = window.scrollY || document.documentElement.scrollTop;
+    if (navbar) navbar.classList.toggle("scrolled", y > 40);
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    if (progress && h > 0) progress.style.width = (y / h * 100).toFixed(2) + "%";
+    if (backTop) backTop.classList.toggle("show", y > 600);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  if (backTop) backTop.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: reduced ? "auto" : "smooth" }); });
+
+  /* ---------- Mobile menu ---------- */
+  var menuBtn = document.getElementById("menuBtn");
+  var mobileMenu = document.getElementById("mobileMenu");
+  var iconOpen = document.getElementById("menuIconOpen");
+  var iconClose = document.getElementById("menuIconClose");
+  function setMenu(open) {
+    if (!mobileMenu) return;
+    mobileMenu.classList.toggle("hidden", !open);
+    if (iconOpen) iconOpen.classList.toggle("hidden", open);
+    if (iconClose) iconClose.classList.toggle("hidden", !open);
+    if (menuBtn) menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  if (menuBtn) menuBtn.addEventListener("click", function () { setMenu(mobileMenu.classList.contains("hidden")); });
+  document.querySelectorAll(".mobile-link").forEach(function (l) { l.addEventListener("click", function () { setMenu(false); }); });
+
+  /* ---------- Active nav link ---------- */
+  var navLinks = document.querySelectorAll(".nav-link");
+  var spy = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        navLinks.forEach(function (l) { l.classList.toggle("active", l.getAttribute("href") === "#" + e.target.id); });
+      }
+    });
+  }, { rootMargin: "-40% 0px -55% 0px" });
+  ["home", "about", "skills", "projects", "experience", "testimonials", "contact"].forEach(function (id) {
+    var s = document.getElementById(id); if (s) spy.observe(s);
+  });
+
+  /* ---------- Reveal on scroll ---------- */
+  var revealObs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); revealObs.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+  document.querySelectorAll(".reveal, .reveal-l, .reveal-r").forEach(function (el) { revealObs.observe(el); });
+
+  /* ---------- Animated counters ---------- */
+  function animateCounter(el) {
+    var target = parseInt(el.getAttribute("data-target"), 10) || 0;
+    var suffix = el.getAttribute("data-suffix") || "";
+    if (reduced) { el.textContent = target + suffix; return; }
+    var dur = 1600, start = null;
+    function step(ts) {
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased) + suffix;
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var counterObs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { animateCounter(e.target); counterObs.unobserve(e.target); } });
+  }, { threshold: 0.5 });
+  document.querySelectorAll(".counter").forEach(function (el) { counterObs.observe(el); });
+
+  /* ---------- Circular progress + skill bars ---------- */
+  var CIRC = 339.29;
+  function animateCircles(row) {
+    row.querySelectorAll(".circle-prog").forEach(function (c) {
+      var pct = parseInt(c.getAttribute("data-percent"), 10) || 0;
+      c.style.strokeDashoffset = (CIRC - CIRC * pct / 100).toFixed(2);
+    });
+    row.querySelectorAll(".circle-num").forEach(function (n) {
+      var pct = parseInt(n.getAttribute("data-percent"), 10) || 0;
+      if (reduced) { n.textContent = pct + "%"; return; }
+      var dur = 1500, start = null;
+      function step(ts) {
+        if (!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        n.textContent = Math.round(pct * (1 - Math.pow(1 - p, 3))) + "%";
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  var circlesRow = document.getElementById("circlesRow");
+  if (circlesRow) {
+    var circObs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { animateCircles(circlesRow); circObs.disconnect(); } });
+    }, { threshold: 0.25 });
+    circObs.observe(circlesRow);
+  }
+  var barObs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        e.target.style.width = e.target.getAttribute("data-width") + "%";
+        barObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.4 });
+  document.querySelectorAll(".skill-bar-fill").forEach(function (b) { barObs.observe(b); });
+
+  /* ---------- Typing effect ---------- */
+  var typedEl = document.getElementById("typedText");
+  var phrases = ["Full Stack Developer", "MERN Stack Expert", "React & Node Specialist", "I Build Premium Web Apps"];
+  if (typedEl) {
+    if (reduced) { typedEl.textContent = phrases[0]; }
+    else {
+      var pi = 0, ci = 0, deleting = false;
+      (function type() {
+        var word = phrases[pi];
+        ci += deleting ? -1 : 1;
+        typedEl.textContent = word.slice(0, ci);
+        var delay = deleting ? 42 : 82;
+        if (!deleting && ci === word.length) { delay = 1700; deleting = true; }
+        else if (deleting && ci === 0) { deleting = false; pi = (pi + 1) % phrases.length; delay = 320; }
+        setTimeout(type, delay);
+      })();
+    }
+  }
+
+  /* ---------- 3D tilt cards ---------- */
+  if (finePointer && !reduced) {
+    document.querySelectorAll(".tilt").forEach(function (card) {
+      card.addEventListener("mousemove", function (e) {
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5;
+        var y = (e.clientY - r.top) / r.height - 0.5;
+        card.style.transform = "perspective(900px) rotateY(" + (x * 9).toFixed(2) + "deg) rotateX(" + (-y * 9).toFixed(2) + "deg) translateY(-4px)";
+      });
+      card.addEventListener("mouseleave", function () { card.style.transform = ""; });
+    });
+  }
+
+  /* ---------- Custom cursor glow ---------- */
+  if (finePointer && !reduced) {
+    var glow = document.getElementById("cursorGlow");
+    var dot = document.getElementById("cursorDot");
+    var ring = document.getElementById("cursorRing");
+    var mx = innerWidth / 2, my = innerHeight / 2, rx = mx, ry = my, gx = mx, gy = my;
+    document.addEventListener("mousemove", function (e) {
+      mx = e.clientX; my = e.clientY;
+      if (dot) { dot.style.left = mx + "px"; dot.style.top = my + "px"; }
+    }, { passive: true });
+    document.addEventListener("mouseover", function (e) {
+      if (ring) ring.classList.toggle("grow", !!e.target.closest("a, button, input, select, textarea, .card-hover"));
+    });
+    (function loop() {
+      rx += (mx - rx) * 0.16; ry += (my - ry) * 0.16;
+      gx += (mx - gx) * 0.07; gy += (my - gy) * 0.07;
+      if (ring) { ring.style.left = rx + "px"; ring.style.top = ry + "px"; }
+      if (glow) { glow.style.left = gx + "px"; glow.style.top = gy + "px"; }
+      requestAnimationFrame(loop);
+    })();
+  }
+
+  /* ---------- Particle canvas ---------- */
+  var canvas = document.getElementById("particles");
+  if (canvas && !reduced) {
+    var ctx = canvas.getContext("2d");
+    var W, H, parts = [], mouse = { x: -9999, y: -9999 };
+    function resize() {
+      W = canvas.width = window.innerWidth;
+      H = canvas.height = window.innerHeight;
+      var count = W < 768 ? 28 : 55;
+      parts = [];
+      for (var i = 0; i < count; i++) {
+        parts.push({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - 0.5) * 0.35, vy: (Math.random() - 0.5) * 0.35, r: Math.random() * 1.8 + 0.6 });
+      }
+    }
+    resize();
+    window.addEventListener("resize", resize);
+    document.addEventListener("mousemove", function (e) { mouse.x = e.clientX; mouse.y = e.clientY; }, { passive: true });
+    (function draw() {
+      ctx.clearRect(0, 0, W, H);
+      for (var i = 0; i < parts.length; i++) {
+        var p = parts[i];
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < 0 || p.x > W) p.vx *= -1;
+        if (p.y < 0 || p.y > H) p.vy *= -1;
+        var dxm = p.x - mouse.x, dym = p.y - mouse.y, dm = Math.sqrt(dxm * dxm + dym * dym);
+        if (dm < 130 && dm > 0.1) { p.x += dxm / dm * 0.5; p.y += dym / dm * 0.5; }
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(56,189,248,0.55)";
+        ctx.fill();
+        for (var j = i + 1; j < parts.length; j++) {
+          var q = parts[j];
+          var dx = p.x - q.x, dy = p.y - q.y, d = Math.sqrt(dx * dx + dy * dy);
+          if (d < 120) {
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y);
+            ctx.strokeStyle = "rgba(129,140,248," + (0.13 * (1 - d / 120)).toFixed(3) + ")";
+            ctx.lineWidth = 1;
+            ctx.stroke();
+          }
+        }
+      }
+      requestAnimationFrame(draw);
+    })();
+  }
+
+  /* ---------- Project filters ---------- */
+  var filterBtns = document.querySelectorAll(".filter-btn");
+  var projCards = document.querySelectorAll(".project-card");
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      filterBtns.forEach(function (b) { b.classList.remove("active"); });
+      btn.classList.add("active");
+      var f = btn.getAttribute("data-filter");
+      projCards.forEach(function (card) {
+        var cats = (card.getAttribute("data-category") || "").split(" ");
+        var show = f === "all" || cats.indexOf(f) !== -1;
+        card.classList.toggle("proj-card-hide", !show);
+        if (show) {
+          card.classList.remove("in");
+          void card.offsetWidth;
+          card.classList.add("in");
+        }
+      });
+    });
+  });
+
+  /* ---------- Testimonials slider ---------- */
+  var track = document.getElementById("testiTrack");
+  var dotsWrap = document.getElementById("testiDots");
+  var testiWrap = document.getElementById("testiWrap");
+  if (track && dotsWrap) {
+    var total = track.children.length, idx = 0, timer = null;
+    for (var i = 0; i < total; i++) {
+      var d = document.createElement("button");
+      d.className = "testi-dot h-2.5 rounded-full transition-all duration-500";
+      d.setAttribute("aria-label", "Go to testimonial " + (i + 1));
+      (function (n) { d.addEventListener("click", function () { go(n); restart(); }); })(i);
+      dotsWrap.appendChild(d);
+    }
+    var dots = dotsWrap.querySelectorAll(".testi-dot");
+    function paint() {
+      track.style.transform = "translateX(-" + idx * 100 + "%)";
+      dots.forEach(function (dot, n) {
+        if (n === idx) { dot.style.width = "32px"; dot.style.background = "linear-gradient(90deg,#00d4ff,#a855f7)"; }
+        else { dot.style.width = "10px"; dot.style.background = "rgba(255,255,255,.22)"; }
+      });
+    }
+    function go(n) { idx = (n + total) % total; paint(); }
+    function restart() { clearInterval(timer); if (!reduced) timer = setInterval(function () { go(idx + 1); }, 5200); }
+    var prev = document.getElementById("testiPrev");
+    var next = document.getElementById("testiNext");
+    if (prev) prev.addEventListener("click", function () { go(idx - 1); restart(); });
+    if (next) next.addEventListener("click", function () { go(idx + 1); restart(); });
+    if (testiWrap) {
+      testiWrap.addEventListener("mouseenter", function () { clearInterval(timer); });
+      testiWrap.addEventListener("mouseleave", restart);
+      var touchX = null;
+      testiWrap.addEventListener("touchstart", function (e) { touchX = e.touches[0].clientX; }, { passive: true });
+      testiWrap.addEventListener("touchend", function (e) {
+        if (touchX === null) return;
+        var dx = e.changedTouches[0].clientX - touchX;
+        if (Math.abs(dx) > 45) { go(idx + (dx < 0 ? 1 : -1)); restart(); }
+        touchX = null;
+      }, { passive: true });
+    }
+    paint(); restart();
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(title, msg) {
+    var t = document.getElementById("toastTitle");
+    var m = document.getElementById("toastMsg");
+    if (t) t.textContent = title;
+    if (m) m.textContent = msg;
+    if (!toast) return;
+    toast.style.opacity = "1";
+    toast.style.transform = "translate(-50%, 0)";
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.style.opacity = "0";
+      toast.style.transform = "translate(-50%, 6rem)";
+    }, 4200);
+  }
+
+  /* ---------- WhatsApp button ---------- */
+  var WHATSAPP_NUMBER = "";
+  var waBtn = document.getElementById("whatsappBtn");
+  if (waBtn) waBtn.addEventListener("click", function () {
+    var text = encodeURIComponent("Hi Shakir, I saw your portfolio and I would like to discuss a project.");
+    if (WHATSAPP_NUMBER) {
+      window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + text, "_blank");
+    } else {
+      window.location.href = "mailto:shakirhussainkhan9990@gmail.com?subject=" + encodeURIComponent("Project discussion") + "&body=" + text;
+      showToast("Opening your email", "Add your WhatsApp number in the code to enable direct chat.");
+    }
+  });
+
+  /* ---------- Contact form ---------- */
+  var form = document.getElementById("contactForm");
+  var formError = document.getElementById("formError");
+  if (form) form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = document.getElementById("fName").value.trim();
+    var email = document.getElementById("fEmail").value.trim();
+    var service = document.getElementById("fService").value;
+    var budget = document.getElementById("fBudget").value;
+    var message = document.getElementById("fMessage").value.trim();
+    function fail(msg) {
+      if (formError) { formError.textContent = msg; formError.classList.remove("hidden"); }
+    }
+    if (formError) formError.classList.add("hidden");
+    if (!name) { fail("Please enter your name."); document.getElementById("fName").focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { fail("Please enter a valid email address."); document.getElementById("fEmail").focus(); return; }
+    if (!message) { fail("Please tell me a little about your project."); document.getElementById("fMessage").focus(); return; }
+    var subject = encodeURIComponent("Portfolio enquiry — " + service);
+    var body = encodeURIComponent("Hi Shakir,\n\nName: " + name + "\nEmail: " + email + "\nService: " + service + "\nBudget: " + budget + "\n\nProject details:\n" + message + "\n\n— Sent from your portfolio website");
+    showToast("Thank you, " + name.split(" ")[0] + "!", "Opening your email app — just hit send and I will reply within 24 hours.");
+    setTimeout(function () {
+      window.location.href = "mailto:shakirhussainkhan9990@gmail.com?subject=" + subject + "&body=" + body;
+    }, 650);
+    form.reset();
+    document.getElementById("fBudget").value = "$500 — $2,000";
+  });
+
+  /* ---------- Footer year ---------- */
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
