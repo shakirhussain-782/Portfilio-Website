@@ -8,7 +8,7 @@
 <meta property="og:title" content="Shakir Hussain — Full Stack Web Developer">
 <meta property="og:description" content="Building digital experiences that impress. MERN Stack | React & Node Expert.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300d4ff'/%3E%3Cstop offset='1' stop-color='%23a855f7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='url(%23g)'/%3E%3Ctext x='50' y='67' font-size='46' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3ESH%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/jpeg" href="logo1.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -44,6 +44,7 @@ section{scroll-margin-top:96px}
 @keyframes pulseDot{0%{box-shadow:0 0 0 0 rgba(52,211,153,.6)}70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+@keyframes whatsappBlink{0%,100%{opacity:1}50%{opacity:.55}}
 @keyframes spinSlow{to{transform:rotate(360deg)}}
 @keyframes scrollWheel{0%{transform:translateY(0);opacity:1}70%{transform:translateY(12px);opacity:0}100%{transform:translateY(0);opacity:0}}
 @keyframes gradMove{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
@@ -76,29 +77,70 @@ select.input option{background:#0d0d24;color:#e5e7eb}
 #cursorRing{position:fixed;width:38px;height:38px;border-radius:50%;border:1.5px solid rgba(0,212,255,.55);pointer-events:none;transform:translate(-50%,-50%);z-index:9998;left:0;top:0;transition:width .25s,height .25s,border-color .25s,background .25s}
 #cursorRing.grow{width:64px;height:64px;border-color:rgba(168,85,247,.8);background:rgba(0,212,255,.07)}
 @media(hover:none),(max-width:768px){#cursorGlow,#cursorDot,#cursorRing{display:none}}
-#preloader{transition:opacity .6s,visibility .6s}
+#preloader{background:#000;transition:opacity .6s ease,visibility .6s ease}
 #preloader.done{opacity:0;visibility:hidden}
-.loader-bar{animation:loadBar 1s cubic-bezier(.2,.8,.2,1) forwards}
-@keyframes loadBar{from{width:0}to{width:100%}}
+.splash-logo{position:relative;width:min(78vw,320px);aspect-ratio:1}
+.splash-ring{position:absolute;inset:0;border:4px solid transparent;border-radius:50%;background:linear-gradient(#000,#000) padding-box,conic-gradient(from 0deg,#0757e8 0deg,#1685ff 75deg,#f5f9ff 94deg,#126cff 118deg,#064bd1 205deg,#248cff 286deg,#fff 307deg,#0757e8 330deg) border-box;box-shadow:0 0 24px rgba(0,105,255,.32);animation:splashRotate 8s linear infinite;will-change:transform}
+.splash-logo-crop{position:absolute;left:50%;top:50%;width:63%;height:48%;overflow:hidden;transform:translate(-50%,-50%)}
+.splash-logo-crop img{position:absolute;left:50%;top:50%;width:240%;max-width:none;height:auto;transform:translate(-50%,-50%)}
+@keyframes splashRotate{to{transform:rotate(360deg)}}
+.navbar-logo-crop{position:relative;display:block;width:52px;height:36px;overflow:hidden}
+.navbar-logo-crop img{position:absolute;left:50%;top:50%;width:250%;max-width:none;height:auto;transform:translate(-50%,-50%);filter:url(#logoBgRemoval)}
 #testiTrack{transition:transform .75s cubic-bezier(.2,.8,.2,1)}
 #backTop{transition:.4s;opacity:0;pointer-events:none;transform:translateY(14px)}
 #backTop.show{opacity:1;pointer-events:auto;transform:none}
+#whatsappFloat{animation:whatsappBlink 1.2s ease-in-out infinite}
 #toast{transition:.45s cubic-bezier(.2,.8,.2,1)}
 .proj-card-hide{display:none}
 .noise{position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.028;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E")}
 :focus-visible{outline:2px solid #00d4ff;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}.reveal,.reveal-l,.reveal-r{opacity:1;transform:none}}
+@media(max-width:640px){
+  html,body{min-width:320px;max-width:100%;overflow-x:hidden!important}
+  main,footer,section{max-width:100vw}
+  .orb{overflow:hidden}
+  section{scroll-margin-top:76px}
+  #navbar nav{padding:12px 16px}
+  #navbar .btn-primary{display:none!important}
+  #home{min-height:auto;padding-top:112px;padding-bottom:72px}
+  #home h1{font-size:clamp(2.35rem,12vw,3.25rem)!important;line-height:1.04}
+  #home>div:nth-of-type(2){gap:48px}
+  #home [class~="mt-9"]{width:100%}
+  #home [class~="mt-9"]>a{justify-content:center}
+  #home [class~="mt-12"]{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  #home .reveal-r{max-width:calc(100vw - 32px)}
+  #home .reveal-r .glass-strong.absolute{right:8px!important;left:auto!important}
+  #circlesRow{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #projectGrid{grid-template-columns:minmax(0,1fr)}
+  #contact .grid[class*="lg:grid-cols"]{grid-template-columns:minmax(0,1fr)}
+  #contact [class~="grid-cols-2"]{grid-template-columns:minmax(0,1fr)}
+  #contact form{padding:20px}
+  #contact form [class~="sm:grid-cols-2"]{grid-template-columns:minmax(0,1fr)}
+  #whatsappFloat{bottom:82px;right:14px;width:52px;height:52px}
+  #backTop{bottom:18px;right:14px;width:52px;height:52px}
+  #toast{bottom:16px;max-width:calc(100vw - 32px)}
+  footer nav{align-items:flex-start}
+  footer [class*="border-t"][class*="pt-7"]{text-align:center}
+}
+@media(max-width:380px){
+  #home h1{font-size:2.15rem!important}
+  #home [class~="mt-9"]>a{width:100%}
+  #home [class~="mt-9"] [class*="items-center"]{justify-content:center;width:100%}
+  #whatsappFloat{right:10px}
+  #backTop{right:10px}
+}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Shakir Hussain","jobTitle":"Full Stack Web Developer","email":"mailto:shakirhussainkhan9990@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Karachi","addressCountry":"PK"},"sameAs":["https://github.com/shakirhussain","https://www.linkedin.com/in/shakir-hussain-0121623a9"]}
+{"@context":"https://schema.org","@type":"Person","name":"Shakir Hussain","jobTitle":"Full Stack Web Developer","email":"shakir990211@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Karachi","addressCountry":"PK"},"sameAs":["https://github.com/shakirhussain","https://www.linkedin.com/in/shakir-hussain-0121623a9"]}
 </script>
 </head>
 <body class="antialiased">
 <!-- Preloader -->
-<div id="preloader" class="fixed inset-0 z-[10000] flex flex-col items-center justify-center bg-[#05050f]">
-  <div class="font-display text-5xl md:text-6xl font-bold tracking-tight">SH<span class="grad-text">.</span></div>
-  <div class="mt-6 h-1 w-44 overflow-hidden rounded-full bg-white/10"><div class="loader-bar h-full rounded-full" style="background:linear-gradient(90deg,#00d4ff,#a855f7)"></div></div>
-  <p class="mt-4 text-xs uppercase tracking-[.35em] text-slate-400">Shakir Hussain</p>
+<div id="preloader" class="fixed inset-0 z-[10000] flex items-center justify-center" aria-label="Loading website">
+  <div class="splash-logo" aria-hidden="true">
+    <div class="splash-ring"></div>
+    <div class="splash-logo-crop"><img src="logo.jpg" alt=""></div>
+  </div>
 </div>
 
 <!-- Scroll progress -->
@@ -114,12 +156,12 @@ select.input option{background:#0d0d24;color:#e5e7eb}
   <div class="orb right-[-160px] top-[380px] h-[520px] w-[520px]" style="background:rgba(147,51,234,.18);animation:floaty 13s ease-in-out infinite reverse"></div>
   <div class="orb bottom-[-200px] left-[30%] h-[440px] w-[440px]" style="background:rgba(79,70,229,.14);animation:floaty2 10s ease-in-out infinite"></div>
 </div>
-<svg width="0" height="0" class="absolute" aria-hidden="true"><defs><linearGradient id="circleGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00d4ff"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs></svg>
+<svg width="0" height="0" class="absolute" aria-hidden="true"><defs><filter id="logoBgRemoval" color-interpolation-filters="sRGB"><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1.5 1.5 1.5 0 -0.25"/></filter><linearGradient id="circleGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00d4ff"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs></svg>
 
 <!-- ============ NAVBAR ============ -->
 <header id="navbar" class="fixed inset-x-0 top-0 z-[900] transition-all duration-500">
   <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8" aria-label="Main navigation">
-    <a href="#home" class="font-display text-[28px] font-bold leading-none tracking-tight text-white" aria-label="Shakir Hussain home">SH<span class="grad-text">.</span></a>
+    <a href="#home" class="flex items-center" aria-label="Shakir Hussain home"><span class="navbar-logo-crop"><img src="logo1.jpg" alt=""></span></a>
     <ul class="hidden items-center gap-8 text-[13px] font-medium uppercase tracking-wider text-slate-300 lg:flex">
       <li><a class="nav-link active" href="#home">Home</a></li>
       <li><a class="nav-link" href="#about">About</a></li>
@@ -189,7 +231,7 @@ select.input option{background:#0d0d24;color:#e5e7eb}
           <a href="https://www.linkedin.com/in/shakir-hussain-0121623a9" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" class="glass btn-ghost flex h-11 w-11 items-center justify-center rounded-full text-slate-200">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0z"/></svg>
           </a>
-          <a href="mailto:shakirhussainkhan9990@gmail.com" aria-label="Send email" class="glass btn-ghost flex h-11 w-11 items-center justify-center rounded-full text-slate-200">
+          <a href="mailto:shakir990211@gmail.com" aria-label="Send email" class="glass btn-ghost flex h-11 w-11 items-center justify-center rounded-full text-slate-200">
             <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg>
           </a>
         </div>
@@ -334,7 +376,7 @@ select.input option{background:#0d0d24;color:#e5e7eb}
         <div class="mt-8 grid grid-cols-2 gap-3 text-sm">
           <div class="glass rounded-xl px-4 py-3"><p class="text-[11px] uppercase tracking-widest text-slate-500">Name</p><p class="mt-0.5 font-medium text-white">Shakir Hussain</p></div>
           <div class="glass rounded-xl px-4 py-3"><p class="text-[11px] uppercase tracking-widest text-slate-500">Location</p><p class="mt-0.5 font-medium text-white">Karachi, Pakistan</p></div>
-          <div class="glass rounded-xl px-4 py-3"><p class="text-[11px] uppercase tracking-widest text-slate-500">Email</p><a href="mailto:shakirhussainkhan9990@gmail.com" class="mt-0.5 block truncate font-medium text-cyan-300 hover:underline">shakirhussainkhan9990@gmail.com</a></div>
+          <div class="glass rounded-xl px-4 py-3"><p class="text-[11px] uppercase tracking-widest text-slate-500">Email</p><a href="mailto:shakir990211@gmail.com" class="mt-0.5 block truncate font-medium text-cyan-300 hover:underline">shakir990211@gmail.com</a></div>
           <div class="glass rounded-xl px-4 py-3"><p class="text-[11px] uppercase tracking-widest text-slate-500">Status</p><p class="mt-0.5 flex items-center gap-2 font-medium text-emerald-300"><span class="h-2 w-2 rounded-full bg-emerald-400" style="animation:pulseDot 2s infinite"></span>Open to work</p></div>
         </div>
 
@@ -738,11 +780,11 @@ select.input option{background:#0d0d24;color:#e5e7eb}
 
     <div class="grid gap-8 lg:grid-cols-[.9fr_1.1fr]">
       <div class="reveal-l space-y-5">
-        <a href="mailto:shakirhussainkhan9990@gmail.com" class="glass card-hover flex items-center gap-4 rounded-[1.4rem] p-6">
+        <a href="mailto:shakir990211@gmail.com" class="glass card-hover flex items-center gap-4 rounded-[1.4rem] p-6">
           <span class="flex h-13 w-13 shrink-0 items-center justify-center rounded-2xl p-3.5 text-white" style="background:linear-gradient(135deg,#00d4ff,#2563eb);box-shadow:0 10px 28px -8px rgba(0,212,255,.65)">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg>
           </span>
-          <span class="min-w-0"><span class="block text-xs uppercase tracking-widest text-slate-500">Email me</span><span class="block truncate font-medium text-white">shakirhussainkhan9990@gmail.com</span></span>
+          <span class="min-w-0"><span class="block text-xs uppercase tracking-widest text-slate-500">Email me</span><span class="block truncate font-medium text-white">shakir990211@gmail.com</span></span>
           <svg class="ml-auto shrink-0 text-slate-500" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
 
@@ -764,13 +806,13 @@ select.input option{background:#0d0d24;color:#e5e7eb}
           </a>
         </div>
 
-        <button id="whatsappBtn" class="card-hover flex w-full items-center gap-4 rounded-[1.4rem] p-6 text-left" style="background:linear-gradient(135deg,rgba(22,163,74,.18),rgba(21,128,61,.08));border:1px solid rgba(34,197,94,.4)">
+        <a id="whatsappBtn" href="https://wa.me/923303846226?text=Hi%20Shakir%2C%20I%20saw%20your%20portfolio%20and%20I%20would%20like%20to%20discuss%20a%20project." aria-label="Chat on WhatsApp" class="card-hover flex w-full items-center gap-4 rounded-[1.4rem] p-6 text-left" style="background:linear-gradient(135deg,rgba(22,163,74,.18),rgba(21,128,61,.08));border:1px solid rgba(34,197,94,.4)">
           <span class="flex shrink-0 items-center justify-center rounded-2xl p-3.5 text-white" style="background:linear-gradient(135deg,#22c55e,#15803d);box-shadow:0 10px 28px -8px rgba(34,197,94,.7)">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.1 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87zm8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41z"/></svg>
           </span>
-          <span><span class="block font-display font-semibold text-white">Chat on WhatsApp</span><span class="block text-sm text-slate-300">Fastest reply — usually within a few hours</span></span>
+          <span><span class="block font-display font-semibold text-white">Chat on WhatsApp</span><span class="block text-sm text-slate-300">+92 330 3846226</span></span>
           <svg class="ml-auto shrink-0 text-emerald-300" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </button>
+        </a>
       </div>
 
       <div class="reveal-r">
@@ -847,7 +889,7 @@ select.input option{background:#0d0d24;color:#e5e7eb}
       <div class="flex items-center gap-2.5">
         <a href="https://github.com/shakirhussain" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="glass btn-ghost flex h-10 w-10 items-center justify-center rounded-full text-slate-200"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.28 1.06.41 2.24 0 1.6-.01 3.24-.01.68.21 1.67.79 1.67 4.57-1.52 7.86-5.83 7.86-10.91C23.5 5.65 18.35.5 12 .5z"/></svg></a>
         <a href="https://www.linkedin.com/in/shakir-hussain-0121623a9" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="glass btn-ghost flex h-10 w-10 items-center justify-center rounded-full text-slate-200"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0z"/></svg></a>
-        <a href="mailto:shakirhussainkhan9990@gmail.com" aria-label="Email" class="glass btn-ghost flex h-10 w-10 items-center justify-center rounded-full text-slate-200"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg></a>
+        <a href="mailto:shakir990211@gmail.com" aria-label="Email" class="glass btn-ghost flex h-10 w-10 items-center justify-center rounded-full text-slate-200"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg></a>
       </div>
     </div>
     <div class="mt-10 flex flex-col items-center justify-between gap-3 border-t border-white/8 pt-7 text-[13px] text-slate-500 md:flex-row">
@@ -856,6 +898,10 @@ select.input option{background:#0d0d24;color:#e5e7eb}
     </div>
   </div>
 </footer>
+
+<a id="whatsappFloat" href="https://wa.me/923303846226?text=Hi%20Shakir%2C%20I%20saw%20your%20portfolio%20and%20I%20would%20like%20to%20discuss%20a%20project." aria-label="Chat on WhatsApp" class="fixed bottom-24 right-6 z-[950] flex h-12 w-12 items-center justify-center rounded-full shadow-2xl" style="background:linear-gradient(135deg,#22c55e,#15803d);box-shadow:0 12px 28px -8px rgba(34,197,94,.65)">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.1 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.82 9.82 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87zm8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41z"/></svg>
+</a>
 
 <button id="backTop" aria-label="Back to top" class="btn-primary fixed bottom-6 right-6 z-[950] flex h-12 w-12 items-center justify-center rounded-full">
   <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
@@ -872,12 +918,50 @@ select.input option{background:#0d0d24;color:#e5e7eb}
   "use strict";
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  var favicon = document.querySelector('link[rel="icon"]');
+  if (favicon) {
+    var faviconLogo = new Image();
+    faviconLogo.onload = function () {
+      var faviconCanvas = document.createElement("canvas");
+      faviconCanvas.width = 128;
+      faviconCanvas.height = 128;
+      var faviconContext = faviconCanvas.getContext("2d");
+      if (!faviconContext) {
+        console.error("Could not create the circular favicon.");
+        return;
+      }
+      faviconContext.beginPath();
+      faviconContext.arc(64, 64, 62, 0, Math.PI * 2);
+      var faviconGradient = faviconContext.createLinearGradient(0, 0, 128, 128);
+      faviconGradient.addColorStop(0, "#1685ff");
+      faviconGradient.addColorStop(1, "#0737c9");
+      faviconContext.fillStyle = faviconGradient;
+      faviconContext.fill();
+      faviconContext.save();
+      faviconContext.beginPath();
+      faviconContext.arc(64, 64, 58, 0, Math.PI * 2);
+      faviconContext.clip();
+      faviconContext.globalCompositeOperation = "screen";
+      faviconContext.drawImage(faviconLogo, 450, 450, 700, 700, 0, 0, 128, 128);
+      faviconContext.restore();
+      faviconContext.beginPath();
+      faviconContext.arc(64, 64, 61, 0, Math.PI * 2);
+      faviconContext.strokeStyle = "#8edbff";
+      faviconContext.lineWidth = 4;
+      faviconContext.stroke();
+      favicon.href = faviconCanvas.toDataURL("image/png");
+      favicon.type = "image/png";
+    };
+    faviconLogo.onerror = function () {
+      console.error("Could not load logo1.jpg for the favicon.");
+    };
+    faviconLogo.src = "logo1.jpg";
+  }
 
   /* ---------- Preloader ---------- */
   var preloader = document.getElementById("preloader");
   function hidePreloader() { if (preloader) preloader.classList.add("done"); }
-  window.addEventListener("load", function () { setTimeout(hidePreloader, 450); });
-  setTimeout(hidePreloader, 2200);
+  setTimeout(hidePreloader, 2500);
 
   /* ---------- Navbar / progress / back-top on scroll ---------- */
   var navbar = document.getElementById("navbar");
@@ -1167,18 +1251,17 @@ select.input option{background:#0d0d24;color:#e5e7eb}
   }
 
   /* ---------- WhatsApp button ---------- */
-  var WHATSAPP_NUMBER = "";
+  var WHATSAPP_NUMBER = "923303846226";
   var waBtn = document.getElementById("whatsappBtn");
-  if (waBtn) waBtn.addEventListener("click", function () {
+  function openWhatsApp() {
     var text = encodeURIComponent("Hi Shakir, I saw your portfolio and I would like to discuss a project.");
     if (WHATSAPP_NUMBER) {
       window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + text, "_blank");
     } else {
-      window.location.href = "mailto:shakirhussainkhan9990@gmail.com?subject=" + encodeURIComponent("Project discussion") + "&body=" + text;
+      window.location.href = "mailto:shakir990211@gmail.com?subject=" + encodeURIComponent("Project discussion") + "&body=" + text;
       showToast("Opening your email", "Add your WhatsApp number in the code to enable direct chat.");
     }
-  });
-
+  }
   /* ---------- Contact form ---------- */
   var form = document.getElementById("contactForm");
   var formError = document.getElementById("formError");
@@ -1200,7 +1283,7 @@ select.input option{background:#0d0d24;color:#e5e7eb}
     var body = encodeURIComponent("Hi Shakir,\n\nName: " + name + "\nEmail: " + email + "\nService: " + service + "\nBudget: " + budget + "\n\nProject details:\n" + message + "\n\n— Sent from your portfolio website");
     showToast("Thank you, " + name.split(" ")[0] + "!", "Opening your email app — just hit send and I will reply within 24 hours.");
     setTimeout(function () {
-      window.location.href = "mailto:shakirhussainkhan9990@gmail.com?subject=" + subject + "&body=" + body;
+      window.location.href = "mailto:shakir990211@gmail.com?subject=" + subject + "&body=" + body;
     }, 650);
     form.reset();
     document.getElementById("fBudget").value = "$500 — $2,000";
